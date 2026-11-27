@@ -21,6 +21,9 @@ document.querySelectorAll('form[data-enquiry]').forEach(form=>{
       .map(([key,value])=>`${key.replace(/_/g,' ').replace(/\b\w/g,c=>c.toUpperCase())}: ${value}`);
     const payload={kind,full_name:plain('full_name'),email:plain('email'),phone:plain('phone'),website_type:type,
       privacy_consent:data.has('privacy_consent'),form_started_at:started,website_url:plain('website_url'),
+      page_count:plain('page_count'),budget_range:plain('budget_range')||plain('budget'),delivery_timeline:plain('delivery_timeline')||plain('timeline'),
+      launch_date:plain('launch_date'),preferred_contact:plain('preferred_contact_channel')||plain('preferred_contact'),contact_time:plain('contact_time')||plain('preferred_time')||plain('meeting_time'),
+      website_category:plain('website_category')||plain('package'),country:plain('country'),organisation:plain('organisation'),project_features:plain('project_features'),
       notes:lines.join('\n').slice(0,1500)};
     if(msg){msg.hidden=false;msg.textContent='Sending your enquiry securely…';}
     button.disabled=true;

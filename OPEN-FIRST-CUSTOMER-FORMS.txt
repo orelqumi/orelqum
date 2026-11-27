@@ -1,0 +1,5 @@
+Orelqumi official customer enquiry forms (GitHub Pages)
+Upload the CONTENTS of this folder to the GitHub repository root, not the enclosing folder.
+Cloudflare CRM must be migrated and deployed first using the separate Cloudflare ZIP.
+Contact details are not invented: fill assets/official-contacts.js with verified business email, number, WhatsApp, office, hours if you want them displayed.
+After commit open contact.html and quote.html, submit a test enquiry, then verify it in the private dashboard.
