@@ -3,14 +3,16 @@
 window.ORELQUMI_SITE = Object.freeze({
  company: 'Orelqumi Technologies',
  tagline: 'Build Beyond Boundaries',
- location: 'Kenya',
- email: '',               // Official public email, verified by Orelqumi
- phone: '',               // Official public number, e.g. +254...
- whatsapp: '',            // Verified WhatsApp number, international format
+ location: 'Kenya (KE)',
+ owner: 'Gyane Baraka Reshmy',
+ title: 'Web Designer & Developer',
+ email: 'barakareshmy@gmail.com',               // Official public email, verified by Orelqumi
+ phone: '0727271122',               // Official public number, e.g. +254...
+ whatsapp: '+254727271122',            // Verified WhatsApp number, international format
  socials: { linkedin: '', facebook: '', instagram: '', x: '' },
- // No unverified experience, delivered-website numbers, certifications or reviews.
+ // Published owner details and linked brands provided by Orelqumi.
  stats: [
-  {number:'7+',label:'Years of experience'},
+  {number:'7 years',label:'Experience'},
   {number:'3',label:'Starting-price options'},
   {number:'4',label:'Development stages'},
   {number:'24/7',label:'Online enquiry form'}
@@ -29,9 +31,10 @@ window.ORELQUMI_SITE = Object.freeze({
   {tier:'Gold',title:'Online store',price:30000,description:'A more capable foundation for products and online sales.',featured:false}
  ],
  portfolioConcepts: [
-  {name:'Corporate presence',industry:'Business',subtitle:'An elegant company website concept',accent:'sand'},
-  {name:'The product collection',industry:'E-commerce',subtitle:'A retail storefront design concept',accent:'copper'},
-  {name:'Creative showcase',industry:'Portfolio',subtitle:'A professional portfolio design concept',accent:'slate'},
-  {name:'School information hub',industry:'Education',subtitle:'An accessible school website concept',accent:'mint'}
+  {name:"Safi Nourish Co",industry:"Food & Nourishment",subtitle:"A digital presence for Safi Nourish Co.",link:"https://safi-nourish-co.pages.dev/",category:"Food",accent:"sand"},
+  {name:"Savens Adult Family Home",industry:"Care Services",subtitle:"An informational website for Savens Adult Family Home.",link:"https://savensadultfamilyhome.github.io/contact.html",category:"Care",accent:"mint"},
+  {name:"HIT Kenya Events",industry:"Events & Entertainment",subtitle:"An online destination for HIT Kenya Events.",link:"https://hitkenyaevents-debug.github.io/hit_kenya/index.html",category:"Events",accent:"copper"},
+  {name:"Nuga Best (Nairobi, Thika Road)",industry:"Wellness",subtitle:"A website for Nuga Best Nairobi, Thika Road.",link:"https://nugabestnairobithikaroad-stack.github.io/nuga-best/",category:"Wellness",accent:"slate"},
+  {name:"Tusonge Digital",industry:"Digital Services",subtitle:"The online presence of Tusonge Digital.",link:"https://tusongedigital.co.ke/",category:"Digital",accent:"sand"}
  ]
 });

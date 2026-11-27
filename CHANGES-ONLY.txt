@@ -1,1 +1,9 @@
-Orelqumi minimal changes: portrait, 7+ years and removal of GitHub features. No other intended changes.
+Orelqumi confirmed updates — 27 November 2026
+- Identity: Gyane Baraka Reshmy, Web Designer & Developer, Kenya (KE).
+- Bio and experience: 7 years.
+- Contact: barakareshmy@gmail.com, 0727271122; WhatsApp https://wa.me/254727271122.
+- Existing supplied owner portrait retained in hero/About with corrected alt text.
+- Existing homepage project grid and Portfolio gallery now display five supplied brands with external Visit Site links; neutral placeholders, not fabricated website screenshots.
+- No GitHub section, extra sections, invented achievements or unrelated company owner data.
+- Original layout, styles, pricing, forms, backend and DB schema unchanged.
+- No new database migration.

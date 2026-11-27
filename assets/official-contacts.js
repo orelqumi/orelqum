@@ -1,10 +1,10 @@
 // Orelqumi official business contacts. Fill in only VERIFIED public-facing details.
 // Do not publish the owner login email unless it is also approved as the business email.
 const ORELQUMI_PUBLIC_CONTACTS = Object.freeze({
-  email: '',
-  phone: '',
-  whatsapp: '', // e.g. +2547... digits with country code
-  office: '',
+  email: 'barakareshmy@gmail.com',
+  phone: '0727271122',
+  whatsapp: '+254727271122', // e.g. +2547... digits with country code
+  office: 'Kenya (KE)',
   hours: ''
 });
 (()=>{const host=document.querySelector('[data-official-contacts]');if(!host)return;
