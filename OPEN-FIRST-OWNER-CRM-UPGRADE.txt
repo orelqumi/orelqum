@@ -1,0 +1,21 @@
+ORELQUMI OWNER DASHBOARD — CUSTOMER REQUIREMENTS
+
+WHAT IS NEW
+- Manual enquiry registration now has dedicated page-count, budget range, deadline, contact method/time, organisation, country and feature fields.
+- Private Enquiries & cancellations shows each submitted request.
+- Owner management > Customers shows the latest matching enquiry per customer email. An enquiry and a registered portal account are separate records; only identical emails can be matched.
+- Existing data, sessions, Paystack and website pages remain in place.
+
+IMPORTANT
+You already executed db/requirements-migration.sql successfully. DO NOT RUN IT AGAIN.
+You do NOT need to modify Cloudflare DB or secrets.
+
+DEPLOY
+Extract, open the folder containing public and functions, then in cmd:
+wrangler pages deploy public --project-name orelqum --branch main
+
+Check: https://orelqum.pages.dev/dashboard.html > Enquiries & cancellations > Register a new enquiry.
+Then check Owner management > Registered customers & website requirements.
+
+OFFICIAL CONTACTS
+Public contact values intentionally remain blank until the owner confirms the official Orelqumi business email, phone/WhatsApp and location. Do not use an admin login email without explicit permission.

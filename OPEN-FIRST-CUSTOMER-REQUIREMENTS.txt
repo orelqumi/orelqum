@@ -1,0 +1,24 @@
+ORELQUMI CUSTOMER REQUIREMENTS + OFFICIAL CONTACTS UPDATE
+
+BACK UP your existing GitHub and D1 database before changes.
+
+STEP 1 — ONE TIME DATABASE MIGRATION (run BEFORE deploy):
+Open CMD inside this extracted folder, then:
+wrangler d1 execute orelqumi-portal --remote --file db/requirements-migration.sql
+Confirm yes. Only run ONCE; if you repeat it you will get duplicate column errors.
+This changes ONLY the leads table and preserves existing records.
+
+STEP 2 — DEPLOY CLOUDFARE:
+wrangler pages deploy public --project-name orelqum --branch main
+
+STEP 3 — UPDATE GITHUB PUBLIC SITE:
+Extract the separate GitHub ZIP and upload its ROOT CONTENTS to the main branch root of github.com/orelqumi/orelqum. This is necessary for the public GitHub Pages forms.
+
+STEP 4 — TEST:
+Submit one test enquiry from https://orelqumi.github.io/orelqum/quote.html and verify it shows in Enquiries & cancellations in the private Cloudflare owner dashboard.
+
+OFFICIAL CONTACT INFORMATION:
+Contact details are intentionally NOT invented or published. Fill only confirmed official information in public/assets/official-contacts.js (for Cloudflare) and assets/official-contacts.js (for GitHub), then redeploy.
+
+SECURITY:
+Keep PAYSTACK_SECRET_KEY only in Cloudflare Secrets. Do not commit your backend or secrets to GitHub Pages.

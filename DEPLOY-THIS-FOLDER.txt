@@ -1,0 +1,11 @@
+ORELQUMI CRM - public enquiry origin fix
+
+This deployment permits form submissions from the main Cloudflare host, Orelqumi GitHub Pages, and Orelqumi-specific numbered Cloudflare preview subdomains.
+
+1. Extract this ZIP.
+2. Open the extracted folder (the one with public and functions).
+3. Open cmd from the address bar.
+4. Run: wrangler pages deploy public --project-name orelqum --branch main
+5. Test the main Cloudflare contact URL and GitHub contact URL.
+
+Keep PAYSTACK_SECRET_KEY and DB binding unchanged. Do not import schema again.

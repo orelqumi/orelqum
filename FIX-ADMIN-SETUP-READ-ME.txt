@@ -1,0 +1,17 @@
+ORELQUMI CRM - ADMINISTRATOR SETUP FIX
+
+Problem: Cloudflare Workers limits PBKDF2 WebCrypto operations to 100,000 iterations, but the previous CRM used 140,000. This caused the first administrator registration to fail with a generic database error even when tables and bindings were correct.
+
+Change: functions/api/portal/_lib.js now uses 100,000 iterations, which Cloudflare Workers supports. All other CRM backend and website files are retained.
+
+DEPLOY:
+1. Extract this ZIP.
+2. Open Command Prompt INSIDE the extracted folder containing public and functions.
+3. Run: wrangler pages deploy public --project-name orelqum --branch main
+4. After successful deployment, go to https://orelqum.pages.dev/dashboard-setup.html and create the FIRST administrator account.
+5. The setup code displayed in your earlier screenshot must be rotated before use. Set a NEW private ORELQUMI_SETUP_KEY in Cloudflare, save it securely, and redeploy so the secret is active. Keep PAYSTACK_SECRET_KEY unchanged.
+6. After your admin is created, remove ORELQUMI_SETUP_KEY and redeploy.
+
+NOTE: Accounts previously registered with the old unsupported 140,000-iteration hash setting may need individual password resets, because this release uses 100,000 iterations. No database migration or deletion is required.
+
+Your GitHub Pages public website remains separate. This ZIP targets Cloudflare Pages for CRM support.

@@ -1,0 +1,14 @@
+ORELQUMI CRM — CLOUDFLARE PAGES DEPLOYMENT
+
+1. Extract this ZIP. In the extracted folder, public, functions, db, and wrangler.json must appear next to each other.
+2. In File Explorer, open the extracted folder, press Alt+D, type cmd, then Enter.
+3. Run:
+   wrangler pages deploy public --project-name orelqum --branch main
+4. Wait for 'Deployment complete!'.
+5. Go to https://orelqum.pages.dev/dashboard-setup.html
+6. Enter owner name, email, strong account password, and the exact ORELQUMI_SETUP_KEY value already saved as a Production Secret in Cloudflare. Never share either secret or password.
+7. After successful owner creation, delete the ORELQUMI_SETUP_KEY Production secret and redeploy if prompted. Keep PAYSTACK_SECRET_KEY.
+
+If the form says 'Database not configured', check that Pages Production D1 binding DB points to orelqumi-portal; the wrangler.json in this package also declares the same existing database. If it says 'Admin setup is not enabled', ensure ORELQUMI_SETUP_KEY exists and is >=24 characters and the deployment is Production. The code permits only the first admin account.
+
+Do NOT re-import db/schema.sql if you have already imported it (previously 14 queries succeeded). Do NOT delete the existing D1 database. This package is for Cloudflare Pages server functions, not for uploading wholesale to GitHub Pages. GitHub Pages cannot run the functions.
