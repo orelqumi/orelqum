@@ -1,0 +1,90 @@
+<!-- ============================================================
+  FEATURED WORK SECTION: paste this whole block where your
+  projects/brands section is. Everything is scoped to #fw-work,
+  so nothing else on your site changes.
+  To change the accent colour, edit --fw-accent below.
+============================================================= -->
+<section id="fw-work" aria-labelledby="fw-title">
+<style>
+#fw-work{--fw-accent:#6c5ce7;--fw-tint:#eeebff;--fw-ink:#1e1b3a;--fw-mute:#6b7280;--fw-bg:#f5f7fb;
+  background:var(--fw-bg);padding:64px 20px;font-family:inherit;box-sizing:border-box}
+#fw-work *{box-sizing:border-box}
+#fw-work .fw-wrap{max-width:1100px;margin:0 auto}
+#fw-work .fw-title{margin:0 0 24px;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--fw-ink)}
+#fw-work .fw-filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+#fw-work .fw-pill{border:1px solid #e3e6ef;background:#fff;color:var(--fw-ink);border-radius:999px;
+  padding:10px 18px;font:inherit;font-size:14px;font-weight:500;cursor:pointer;transition:background .2s,color .2s}
+#fw-work .fw-pill:hover{border-color:var(--fw-accent)}
+#fw-work .fw-pill[aria-pressed="true"]{background:var(--fw-accent);border-color:var(--fw-accent);color:#fff}
+#fw-work .fw-pill:focus-visible,#fw-work .fw-link:focus-visible{outline:3px solid var(--fw-accent);outline-offset:2px}
+#fw-work .fw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+@media(max-width:900px){#fw-work .fw-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){#fw-work .fw-grid{grid-template-columns:1fr}}
+#fw-work .fw-card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 14px rgba(30,27,58,.07);
+  transition:transform .2s,box-shadow .2s,opacity .25s}
+#fw-work .fw-card:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(30,27,58,.13)}
+#fw-work .fw-card.fw-hide{display:none}
+#fw-work .fw-img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:#e9e7fb}
+#fw-work .fw-body{padding:20px}
+#fw-work .fw-name{margin:0;font-size:18px;font-weight:700;color:var(--fw-ink)}
+#fw-work .fw-cat{margin:4px 0 0;font-size:15px;color:var(--fw-mute)}
+#fw-work .fw-desc{margin:12px 0 0;font-size:15px;line-height:1.5;color:var(--fw-mute)}
+#fw-work .fw-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#fw-work .fw-tag{background:var(--fw-tint);color:var(--fw-accent);border:1px solid #ddd8ff;border-radius:999px;
+  padding:4px 12px;font-size:13px;font-weight:500}
+#fw-work .fw-link{display:inline-block;margin-top:14px;color:var(--fw-accent);font-weight:600;text-decoration:none;font-size:15px}
+#fw-work .fw-link span{display:inline-block;transition:transform .2s}
+#fw-work .fw-link:hover span{transform:translate(2px,-2px)}
+@media(prefers-reduced-motion:reduce){#fw-work *{transition:none!important}}
+</style>
+
+<div class="fw-wrap">
+  <h2 class="fw-title" id="fw-title">Featured work</h2>
+  <div class="fw-filters" id="fw-filters" role="group" aria-label="Filter projects"></div>
+  <div class="fw-grid" id="fw-grid"></div>
+</div>
+
+<script>
+(function(){
+  /* ===== EDIT YOUR PROJECTS HERE ===== */
+  var PROJECTS=[
+    {name:"Safi Nourish Co",cats:["Website Development"],desc:"Website for Safi Nourish Co.",tags:[],url:"https://safi-nourish-co.pages.dev/"},
+    {name:"Savens Adult Family Home",cats:["Website Development"],desc:"Website for an adult family home with a contact page.",tags:[],url:"https://savensadultfamilyhome.github.io/contact.html"},
+    {name:"HIT Kenya",cats:["Website Development","Branding"],desc:"Events and entertainment platform website.",tags:["Brand identity"],url:"https://hitkenyaevents-debug.github.io/hit_kenya/index.html"},
+    {name:"Nuga Best",cats:["Website Development"],desc:"Website for a wellness centre on Thika Road, Nairobi.",tags:[],url:"https://nugabestnairobithikaroad-stack.github.io/nuga-best/"},
+    {name:"Tusonge Digital",cats:["Website Development"],desc:"Website for a digital agency in Kenya.",tags:[],url:"https://tusongedigital.co.ke/"}
+    /* Optional: add image:"your-screenshot.jpg" to any project to use your own screenshot */
+  ];
+  var FILTERS=["All","Website Development","Application Development","Branding","Digital Marketing","Video Production"];
+  /* ==================================== */
+
+  var grid=document.getElementById("fw-grid"),bar=document.getElementById("fw-filters");
+  function shot(u){return "https://s0.wp.com/mshots/v1/"+encodeURIComponent(u)+"?w=800&h=500";}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+
+  PROJECTS.forEach(function(p){
+    var c=document.createElement("article");c.className="fw-card";c.dataset.cats=p.cats.join("|");
+    c.innerHTML='<img class="fw-img" loading="lazy" alt="Screenshot of '+esc(p.name)+'" src="'+esc(p.image||shot(p.url))+'">'+
+      '<div class="fw-body"><h3 class="fw-name">'+esc(p.name)+'</h3><p class="fw-cat">'+esc(p.cats.join(" · "))+'</p>'+
+      '<p class="fw-desc">'+esc(p.desc)+'</p>'+
+      (p.tags.length?'<div class="fw-tags">'+p.tags.map(function(t){return '<span class="fw-tag">'+esc(t)+'</span>';}).join("")+'</div>':"")+
+      (p.url?'<a class="fw-link" href="'+esc(p.url)+'" target="_blank" rel="noopener">Visit website <span aria-hidden="true">↗</span></a>':"")+'</div>';
+    grid.appendChild(c);
+  });
+
+  FILTERS.forEach(function(f,i){
+    var b=document.createElement("button");b.type="button";b.className="fw-pill";b.textContent=f;
+    b.setAttribute("aria-pressed",i===0?"true":"false");
+    b.addEventListener("click",function(){
+      bar.querySelectorAll(".fw-pill").forEach(function(x){x.setAttribute("aria-pressed","false");});
+      b.setAttribute("aria-pressed","true");
+      grid.querySelectorAll(".fw-card").forEach(function(c){
+        var show=f==="All"||c.dataset.cats.split("|").indexOf(f)>-1;
+        c.classList.toggle("fw-hide",!show);
+      });
+    });
+    bar.appendChild(b);
+  });
+})();
+</script>
+</section>
