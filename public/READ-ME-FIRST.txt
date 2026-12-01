@@ -1,0 +1,54 @@
+ORELQUMI TECHNOLOGIES — DESIGN 5 CONNECTED CRM DASHBOARD
+==============================================
+
+THIS IS A TWO-FILE ADDITIVE UPDATE, NOT A WHOLE WEBSITE REPLACEMENT.
+
+Included:
+  dashboard-design5.html
+  assets/orelqumi-design5-live.js
+
+IMPORTANT — DO NOT upload this small ZIP as the entire Cloudflare Pages deployment!
+Doing so would overwrite the rest of your website or cause your API functions to disappear.
+
+SAFE INSTALLATION:
+1. Start with the CURRENT COMPLETE Cloudflare Pages deployment source folder
+   already used for the active `orelqum` project. Do not use an older backup.
+2. Keep all existing public/ pages, public/assets/, functions/, db/ and
+   Cloudflare settings exactly as they are.
+3. Copy dashboard-design5.html into that project's existing public/ folder.
+4. Copy assets/orelqumi-design5-live.js into that project's existing
+   public/assets/ folder.
+5. Confirm the existing functions/api/portal/{me,leads,overview,manage}.js
+   still exist in the same deployment source.
+6. Deploy the ENTIRE ORIGINAL PROJECT SOURCE plus the two new files using
+   the same established Cloudflare Pages deployment process:
+      wrangler pages deploy public --project-name orelqum --branch main
+   Run from the original project's folder, with its existing functions/ present.
+7. Log in as before at https://orelqum.pages.dev/dashboard-login.html
+8. Open https://orelqum.pages.dev/dashboard-design5.html
+9. The existing https://orelqum.pages.dev/dashboard.html remains unchanged.
+
+DATA / ACCESS:
+- Uses the existing session cookie and /api/portal/me administrator check.
+- Loads real enquiries from GET /api/portal/leads.
+- Loads customers, projects, invoices and payments from GET /api/portal/overview.
+- Saves only intentionally edited lead status/notes/contact marker through
+  the EXISTING POST /api/portal/leads (confirmation by clicking Save).
+- Follows existing statuses: New, Contacted, Quoted, Interested, Won,
+  Cancelled and Lost. No new database fields and no schema changes.
+- Customer accounts, projects, invoice creation, password management and
+  Paystack operations remain in the existing classic dashboard.
+- No passwords, tokens, secret keys or database credentials are in these files.
+- All data calls are same-origin; install on Cloudflare, not GitHub Pages.
+
+LIMITATIONS / CHECKS:
+- This integration is based on the locally available Orelqumi Owner Dashboard
+  Requirements source package. If you've changed the live APIs since then,
+  compare current routes before deployment.
+- It hasn't been deployed or tested against your live private customer data.
+- Follow-up priorities mean 'new/contacted without last_contacted_at'; they
+  are not calendar reminders. We do not invent due dates.
+- Invoice totals and project totals reflect the existing overview API's caps
+  (up to 200 projects/invoices), not necessarily unlimited historical totals.
+- Payments are read-only and are not modified in Design 5.
+- For rollback simply use dashboard.html. No existing file is overwritten.
