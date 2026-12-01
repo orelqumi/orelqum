@@ -22,7 +22,7 @@
 #orelqumi-featured-work .fw-card:hover .fw-thumb img{transform:scale(1.03)}
 #orelqumi-featured-work .fw-body{padding:20px;position:relative}
 #orelqumi-featured-work .fw-placeholder-label{position:absolute;right:20px;top:17px;color:var(--accent,#f06a2b);font-size:11px;font-weight:700;line-height:1.5}
-#orelqumi-featured-work .fw-body h3{margin:0 84px 8px 0;color:#19212b;font-family:inherit;font-weight:800;font-size:18px;line-height:1.4;letter-spacing:normal}
+#orelqumi-featured-work .fw-body h3{margin:0 0 8px 0;color:#19212b;font-family:inherit;font-weight:800;font-size:18px;line-height:1.4;letter-spacing:normal}
 #orelqumi-featured-work .fw-category{color:#6b7280;font-size:15px;font-weight:400;line-height:1.45;margin:0 0 12px}
 #orelqumi-featured-work .fw-description{color:#666e7d;font-size:14.5px;line-height:1.55;margin:0 0 16px}
 #orelqumi-featured-work .fw-tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
