@@ -1,0 +1,4626 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-02T07:05:28.600Z",
+  "source": "public HTML and explicitly approved public contact/calculator literals",
+  "pages": [
+    {
+      "title": "About Orelqumi Technologies | Website Development",
+      "url": "https://orelqum.pages.dev/about.html",
+      "access": "public",
+      "summary": "Learn about Orelqumi Technologies, its website development services and practical web design training for businesses and individuals.",
+      "headings": [
+        "Technology with a purpose.",
+        "More than an online presence.",
+        "What guides our work.",
+        "Craft",
+        "Clarity",
+        "Opportunity",
+        "Ready to build what’s next?"
+      ],
+      "services": [],
+      "prices": [],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Learn Web Development | Orelqumi Academy",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "access": "public",
+      "summary": "Explore beginner-friendly web development training through Orelqumi Academy, including HTML, CSS and practical website projects.",
+      "headings": [
+        "Learn the skills to create on the web.",
+        "Learn by doing.",
+        "Popular learning pathways.",
+        "Web development fundamentals",
+        "Front-end development",
+        "Website building for businesses",
+        "Start building your skills."
+      ],
+      "services": [
+        {
+          "name": "Web development fundamentals",
+          "description": "Learn how the web works and build a first responsive page.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Front-end development",
+          "description": "Progress through HTML, CSS, JavaScript and modern front-end practices.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Website building for businesses",
+          "description": "Plan, create and publish a useful business website.",
+          "includes": [],
+          "prices": []
+        }
+      ],
+      "prices": [],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "access": "public",
+      "summary": "Estimate your website cost by selecting site type, page count, features and optional maintenance. Send the estimate to Orelqumi for a quote.",
+      "headings": [
+        "Build Your Website. See Your Estimated Price.",
+        "Choose your requirements",
+        "From estimated cost to a real project.",
+        "Customise",
+        "Review",
+        "Enquire",
+        "Agree"
+      ],
+      "services": [],
+      "prices": [
+        "KSh 1,500",
+        "KSh 5,000",
+        "KSh 2,000",
+        "KSh 1,500 / month",
+        "KSh 3,000 / month",
+        "KSh 13,000",
+        "KSh 0"
+      ],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "access": "public",
+      "summary": "Contact Orelqumi Technologies about a website project, request a consultation or discuss business website development services.",
+      "headings": [
+        "Start a conversation or request a meeting.",
+        "Send us a message",
+        "Choose the style that works for you.",
+        "Official Orelqumi contacts"
+      ],
+      "services": [],
+      "prices": [
+        "KSh 10,000",
+        "KSh 10,000–19,999",
+        "KSh 20,000–39,999",
+        "KSh 40,000–79,999",
+        "KSh 80,000–149,999",
+        "KSh 150,000+"
+      ],
+      "packages": [],
+      "faq": [],
+      "contacts": [
+        {
+          "label": "email",
+          "value": "barakareshmy@gmail.com",
+          "href": "mailto:barakareshmy@gmail.com"
+        },
+        {
+          "label": "phone",
+          "value": "0727271122",
+          "href": "tel:0727271122"
+        },
+        {
+          "label": "whatsapp",
+          "value": "+254727271122",
+          "href": "https://wa.me/254727271122"
+        },
+        {
+          "label": "office",
+          "value": "Kenya (KE)",
+          "href": ""
+        },
+        {
+          "label": "location",
+          "value": "Kenya (KE)",
+          "href": ""
+        }
+      ],
+      "projects": []
+    },
+    {
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "access": "public",
+      "summary": "Browse Orelqumi Academy web development courses and training pathways for beginners and aspiring website developers.",
+      "headings": [
+        "Practical courses for digital creators.",
+        "Find your learning pathway.",
+        "Web Development Fundamentals",
+        "HTML & CSS Mastery",
+        "JavaScript Essentials",
+        "WordPress Website Building",
+        "Front-end Development Pathway",
+        "Website Launch & Freelancing",
+        "Learning that fits your goals."
+      ],
+      "services": [
+        {
+          "name": "Web Development Fundamentals",
+          "description": "Understand websites, HTML structure and your first web pages.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "HTML & CSS Mastery",
+          "description": "Build beautiful, responsive layouts and accessible interfaces.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "JavaScript Essentials",
+          "description": "Use JavaScript for dynamic content and browser interactions.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "WordPress Website Building",
+          "description": "Build and maintain sites through a content management system.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Front-end Development Pathway",
+          "description": "Combine layout, interactivity and deployment into portfolio projects.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Website Launch & Freelancing",
+          "description": "Learn discovery, estimation, deployment and client handover basics.",
+          "includes": [],
+          "prices": []
+        }
+      ],
+      "prices": [],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Restricted page",
+      "url": "https://orelqum.pages.dev/dashboard-design5.html",
+      "access": "restricted",
+      "summary": "Not included in public assistant answers."
+    },
+    {
+      "title": "Client Portal Sign In | Orelqumi Technologies",
+      "url": "https://orelqum.pages.dev/dashboard-login.html",
+      "access": "public",
+      "summary": "Secure Orelqumi customer project and invoice account login",
+      "headings": [
+        "Your projects, invoices and payments. In one place."
+      ],
+      "services": [],
+      "prices": [],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Restricted page",
+      "url": "https://orelqum.pages.dev/dashboard-setup.html",
+      "access": "restricted",
+      "summary": "Not included in public assistant answers."
+    },
+    {
+      "title": "Restricted page",
+      "url": "https://orelqum.pages.dev/dashboard.html",
+      "access": "restricted",
+      "summary": "Not included in public assistant answers."
+    },
+    {
+      "title": "Website Design & Development | Orelqumi Digital",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "access": "public",
+      "summary": "Orelqumi Digital creates responsive websites, landing pages and web solutions for businesses, entrepreneurs, schools and organisations.",
+      "headings": [
+        "Digital experiences that work harder.",
+        "Built around your business goals.",
+        "Solutions for the real world.",
+        "Business & corporate websites",
+        "Schools & institutions",
+        "E-commerce solutions",
+        "Home & local services",
+        "Website redesign",
+        "Ongoing support",
+        "How we deliver.",
+        "01 · Discover",
+        "02 · Design",
+        "03 · Develop",
+        "04 · Launch",
+        "Bring your project to life."
+      ],
+      "services": [
+        {
+          "name": "Business & corporate websites",
+          "description": "Credible websites that present your organisation clearly.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Schools & institutions",
+          "description": "Engaging platforms for admissions, information and community.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "E-commerce solutions",
+          "description": "Online product catalogues and purchasing experiences.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Home & local services",
+          "description": "Lead-generating websites for service professionals.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Website redesign",
+          "description": "Refresh dated websites with clearer user journeys.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Ongoing support",
+          "description": "Hosting guidance, content updates and maintenance.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "01 · Discover",
+          "description": "We understand your audience, goals and constraints.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "02 · Design",
+          "description": "We plan pages, content and visual direction.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "03 · Develop",
+          "description": "We build and test across devices.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "04 · Launch",
+          "description": "We prepare the site for handover and support.",
+          "includes": [],
+          "prices": []
+        }
+      ],
+      "prices": [],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "access": "public",
+      "summary": "Enquire about Orelqumi Academy courses, coding training and practical website development learning opportunities.",
+      "headings": [
+        "Start your learning journey.",
+        "Training enquiry",
+        "Flexible ways to start."
+      ],
+      "services": [],
+      "prices": [],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "url": "https://orelqum.pages.dev/",
+      "access": "public",
+      "summary": "Orelqumi Technologies helps businesses, individuals and organisations find website development services. Explore websites, estimate costs and request a quote in Kenya and beyond.",
+      "headings": [
+        "Your next big idea deserves a remarkable website.",
+        "Built around what you need.",
+        "Business websites",
+        "Online stores",
+        "Personal portfolios",
+        "Schools & organisations",
+        "Featured Work",
+        "Safi Nourish Co",
+        "Savens Adult Family Home",
+        "HIT Kenya",
+        "Nuga Best (Thika Road, Nairobi)",
+        "Tusonge Digital",
+        "Invest in the right online presence.",
+        "Portfolio site",
+        "Business site",
+        "Online store",
+        "From first conversation to launch.",
+        "Discover",
+        "Plan",
+        "Build",
+        "Launch & support",
+        "Digital support that moves with you.",
+        "A few things worth knowing.",
+        "Let's build something worth visiting."
+      ],
+      "services": [],
+      "prices": [
+        "KSh 8,000",
+        "KSh 13,000",
+        "KSh 30,000",
+        "KSh 8,000,"
+      ],
+      "packages": [
+        {
+          "name": "Portfolio site",
+          "description": "Show your experience, services or creative work online.",
+          "includes": [],
+          "prices": [
+            "KSh 8,000"
+          ]
+        },
+        {
+          "name": "Business site",
+          "description": "Give your business a stronger, more professional online home.",
+          "includes": [],
+          "prices": [
+            "KSh 13,000"
+          ]
+        },
+        {
+          "name": "Online store",
+          "description": "Build a product showcase and a shopping experience.",
+          "includes": [],
+          "prices": [
+            "KSh 30,000"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How much does a website cost?",
+          "answer": "Prices depend on the type of website and features. Portfolio websites start at KSh 8,000, business websites at KSh 13,000 and online stores at KSh 30,000. A final quote follows project scoping."
+        },
+        {
+          "question": "Can I request a custom website?",
+          "answer": "Yes. Tell us what you need through the quotation form, and we can review the requirements for a tailored proposal."
+        },
+        {
+          "question": "Can I estimate my budget first?",
+          "answer": "Yes. Our Build Your Website calculator lets you choose pages and features to see an indicative starting estimate."
+        },
+        {
+          "question": "Do you offer website maintenance?",
+          "answer": "Optional monthly website care is available. Maintenance pricing and inclusions are confirmed separately from development."
+        }
+      ],
+      "contacts": [],
+      "projects": [
+        {
+          "name": "Safi Nourish Co",
+          "category": "Website Development",
+          "description": "A product-focused website presenting cooking tallow, with clear product information and shopping options.",
+          "link": "https://safi-nourish-co.pages.dev/"
+        },
+        {
+          "name": "Savens Adult Family Home",
+          "category": "Website Development",
+          "description": "A residential care website introducing services, the home environment and ways for families to get in touch.",
+          "link": "https://savensadultfamilyhome.github.io/contact.html"
+        },
+        {
+          "name": "HIT Kenya",
+          "category": "Website Development · Branding",
+          "description": "An events and entertainment platform featuring creator experiences, marketplace services and ticketing information.",
+          "link": "https://hitkenyaevents-debug.github.io/hit_kenya/index.html"
+        },
+        {
+          "name": "Nuga Best (Thika Road, Nairobi)",
+          "category": "Website Development",
+          "description": "A wellness website highlighting therapy sessions, equipment and booking information.",
+          "link": "https://nugabestnairobithikaroad-stack.github.io/nuga-best/"
+        },
+        {
+          "name": "Tusonge Digital",
+          "category": "Website Development",
+          "description": "A digital-services website introducing business technology, creative services and ways to start a project.",
+          "link": "https://tusongedigital.co.ke/"
+        }
+      ]
+    },
+    {
+      "title": "Restricted page",
+      "url": "https://orelqum.pages.dev/pay-invoice.html",
+      "access": "restricted",
+      "summary": "Not included in public assistant answers."
+    },
+    {
+      "title": "Restricted page",
+      "url": "https://orelqum.pages.dev/payment-status.html",
+      "access": "restricted",
+      "summary": "Not included in public assistant answers."
+    },
+    {
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "access": "public",
+      "summary": "Explore Orelqumi website design examples and demo concepts for different types of businesses and organisations.",
+      "headings": [
+        "A portfolio built on clear outcomes.",
+        "Brands I've Helped Get Online.",
+        "Safi Nourish Co",
+        "Savens Adult Family Home",
+        "HIT Kenya Events",
+        "Nuga Best (Nairobi, Thika Road)",
+        "Tusonge Digital",
+        "Featured Work",
+        "Safi Nourish Co",
+        "Savens Adult Family Home",
+        "HIT Kenya",
+        "Nuga Best (Thika Road, Nairobi)",
+        "Tusonge Digital",
+        "Have a similar idea?"
+      ],
+      "services": [],
+      "prices": [],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": [
+        {
+          "name": "Safi Nourish Co",
+          "category": "",
+          "description": "A digital presence for Safi Nourish Co.",
+          "link": "https://safi-nourish-co.pages.dev/"
+        },
+        {
+          "name": "Savens Adult Family Home",
+          "category": "",
+          "description": "An informational website for Savens Adult Family Home.",
+          "link": "https://savensadultfamilyhome.github.io/contact.html"
+        },
+        {
+          "name": "HIT Kenya Events",
+          "category": "",
+          "description": "An online destination for HIT Kenya Events.",
+          "link": "https://hitkenyaevents-debug.github.io/hit_kenya/index.html"
+        },
+        {
+          "name": "Nuga Best (Nairobi, Thika Road)",
+          "category": "",
+          "description": "A website for Nuga Best Nairobi, Thika Road.",
+          "link": "https://nugabestnairobithikaroad-stack.github.io/nuga-best/"
+        },
+        {
+          "name": "Tusonge Digital",
+          "category": "",
+          "description": "The online presence of Tusonge Digital.",
+          "link": "https://tusongedigital.co.ke/"
+        },
+        {
+          "name": "Safi Nourish Co",
+          "category": "Website Development",
+          "description": "A website presenting Safi Nourish Co and its nourishment products.",
+          "link": "https://safi-nourish-co.pages.dev/"
+        },
+        {
+          "name": "Savens Adult Family Home",
+          "category": "Website Development",
+          "description": "An informational website outlining adult family home services and contact options.",
+          "link": "https://savensadultfamilyhome.github.io/contact.html"
+        },
+        {
+          "name": "HIT Kenya",
+          "category": "Website Development · Branding",
+          "description": "An events and entertainment platform with media, marketplace and ticket verification features.",
+          "link": "https://hitkenyaevents-debug.github.io/hit_kenya/index.html"
+        },
+        {
+          "name": "Nuga Best (Thika Road, Nairobi)",
+          "category": "Website Development",
+          "description": "A website introducing Nuga Best Thika Road and its wellness offerings.",
+          "link": "https://nugabestnairobithikaroad-stack.github.io/nuga-best/"
+        },
+        {
+          "name": "Tusonge Digital",
+          "category": "Website Development",
+          "description": "A website presenting Tusonge Digital and its digital services.",
+          "link": "https://tusongedigital.co.ke/"
+        }
+      ]
+    },
+    {
+      "title": "Privacy Policy | Orelqumi Technologies",
+      "url": "https://orelqum.pages.dev/privacy.html",
+      "access": "public",
+      "summary": "Read how Orelqumi Technologies describes the handling of website enquiries and personal information.",
+      "headings": [
+        "Privacy and enquiry information.",
+        "What this website does",
+        "Information you may share",
+        "External providers",
+        "Before launching publicly"
+      ],
+      "services": [],
+      "prices": [],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Request a Website Development Quote | Orelqumi",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "access": "public",
+      "summary": "Tell Orelqumi about your project and request a website development quotation for a business site, online store, portfolio or school website.",
+      "headings": [
+        "Tell us about your website project.",
+        "Project details",
+        "Choose how you want the project discussion to happen.",
+        "Already received a final quote?"
+      ],
+      "services": [],
+      "prices": [
+        "KSh 10,000",
+        "KSh 10,000–19,999",
+        "KSh 20,000–39,999",
+        "KSh 40,000–79,999",
+        "KSh 80,000–149,999",
+        "KSh 150,000+"
+      ],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "access": "public",
+      "summary": "Compare Orelqumi school website packages starting at KSh 13,000, with optional website maintenance plans for education providers.",
+      "headings": [
+        "School websites that look more established from day one.",
+        "Choose the right school website package.",
+        "Starter School",
+        "Standard School",
+        "Premium School",
+        "Keep the website current after launch.",
+        "Website Essentials",
+        "School Plus Care",
+        "A simple path from enquiry to launch.",
+        "Discuss",
+        "Agree",
+        "Build",
+        "Launch",
+        "Before you get started",
+        "Ready to discuss your school website?"
+      ],
+      "services": [],
+      "prices": [
+        "KSh 13,000",
+        "KSh 22,000",
+        "KSh 40,000+",
+        "KSh 1,500 / month",
+        "KSh 3,000 / month"
+      ],
+      "packages": [
+        {
+          "name": "Starter School",
+          "description": "For nursery schools and smaller institutions.",
+          "includes": [
+            "Up to 5 informational pages",
+            "Responsive mobile-friendly design",
+            "School profile and programmes",
+            "Photo gallery",
+            "Contact and admissions enquiry links",
+            "Basic on-page SEO setup"
+          ],
+          "prices": [
+            "KSh 13,000"
+          ]
+        },
+        {
+          "name": "Standard School",
+          "description": "For growing primary and secondary schools.",
+          "includes": [
+            "Up to 10 informational pages",
+            "Everything in Starter",
+            "News and announcements section",
+            "Events calendar",
+            "Staff profiles",
+            "Downloadable school documents",
+            "Configured admissions enquiry form"
+          ],
+          "prices": [
+            "KSh 22,000"
+          ]
+        },
+        {
+          "name": "Premium School",
+          "description": "For established schools and colleges.",
+          "includes": [
+            "Custom-designed institutional website",
+            "Content management options",
+            "Advanced admissions features",
+            "School news and media management",
+            "Integrations quoted to requirements",
+            "Extended testing and launch support"
+          ],
+          "prices": [
+            "KSh 40,000+"
+          ]
+        },
+        {
+          "name": "Website Essentials",
+          "description": "",
+          "includes": [
+            "Monthly website health check",
+            "Basic content support",
+            "Light maintenance guidance",
+            "Email follow-up support"
+          ],
+          "prices": [
+            "KSh 1,500 / month"
+          ]
+        },
+        {
+          "name": "School Plus Care",
+          "description": "",
+          "includes": [
+            "Everything in Website Essentials",
+            "Up to 3 small content updates monthly",
+            "Monthly website check-in",
+            "Support for school announcements"
+          ],
+          "prices": [
+            "KSh 3,000 / month"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is KSh 13,000 a monthly payment?",
+          "answer": "No. It is the one-time starting development fee for the Starter School package."
+        },
+        {
+          "question": "Is hosting included?",
+          "answer": "No. Domain registration, hosting and third-party service fees are priced separately unless your written quotation states otherwise."
+        },
+        {
+          "question": "Can we add an online admission portal?",
+          "answer": "Yes, this can be assessed as an additional project. Custom application workflows and student management systems are not part of the basic package."
+        },
+        {
+          "question": "Do we have to subscribe to maintenance?",
+          "answer": "No. Maintenance is optional. You can request it after your website is launched."
+        },
+        {
+          "question": "Can we discuss the project online?",
+          "answer": "Yes. Request a Google Meet, phone, WhatsApp or local in-person consultation through the enquiry form. Meeting times are confirmed manually."
+        }
+      ],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "url": "https://orelqum.pages.dev/services.html",
+      "access": "public",
+      "summary": "Explore Orelqumi website development services for businesses, organisations and schools, including redesigns, online stores and website maintenance.",
+      "headings": [
+        "Services designed to look premium and convert attention into trust.",
+        "Eight clear service areas.",
+        "Business websites",
+        "School websites",
+        "E-commerce builds",
+        "Landing pages",
+        "Website redesigns",
+        "Maintenance & support",
+        "Video-ready content blocks",
+        "Academy training",
+        "A four-step service experience.",
+        "Brief",
+        "Recommend",
+        "Create",
+        "Launch",
+        "A more VIP digital experience for your visitors.",
+        "Not sure which service fits your project?"
+      ],
+      "services": [
+        {
+          "name": "Business websites",
+          "description": "Websites for companies, consultants and professional service providers.",
+          "includes": [
+            "Business presentation",
+            "Lead capture pages",
+            "Modern sections"
+          ],
+          "prices": []
+        },
+        {
+          "name": "School websites",
+          "description": "Websites for schools, colleges and institutions with structured information flow.",
+          "includes": [
+            "Admissions content",
+            "Updates & notices",
+            "Parent confidence"
+          ],
+          "prices": []
+        },
+        {
+          "name": "E-commerce builds",
+          "description": "Showcase products or services with cleaner shopping or enquiry journeys.",
+          "includes": [
+            "Product sections",
+            "Payment-ready design",
+            "Action-driven pages"
+          ],
+          "prices": []
+        },
+        {
+          "name": "Landing pages",
+          "description": "Focused pages for promotions, campaigns, launches and lead generation.",
+          "includes": [
+            "Offer-driven structure",
+            "Fast loading",
+            "Clear conversion path"
+          ],
+          "prices": []
+        },
+        {
+          "name": "Website redesigns",
+          "description": "Refresh older websites so they feel stronger, more modern and more trustworthy.",
+          "includes": [
+            "Visual refinement",
+            "Cleaner navigation",
+            "Better first impression"
+          ],
+          "prices": []
+        },
+        {
+          "name": "Maintenance & support",
+          "description": "Optional care plans after launch so the website stays current and well-presented.",
+          "includes": [
+            "Content updates",
+            "Routine checks",
+            "Support windows"
+          ],
+          "prices": []
+        },
+        {
+          "name": "Video-ready content blocks",
+          "description": "Landing areas prepared for short-form videos, demos, class clips and announcements.",
+          "includes": [
+            "Hero media spaces",
+            "Showcase blocks",
+            "Launch content"
+          ],
+          "prices": []
+        },
+        {
+          "name": "Academy training",
+          "description": "Practical web development learning for beginners, future freelancers and creators.",
+          "includes": [
+            "Structured pathways",
+            "Practical guidance",
+            "Growth-focused learning"
+          ],
+          "prices": []
+        },
+        {
+          "name": "Brief",
+          "description": "Tell Orelqumi what you need and the kind of audience you want to reach.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Recommend",
+          "description": "Receive guidance on the best package, structure or service path.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Create",
+          "description": "The site or section is built with premium styling, structure and motion.",
+          "includes": [],
+          "prices": []
+        },
+        {
+          "name": "Launch",
+          "description": "Approve, publish and continue with optional maintenance if needed.",
+          "includes": [],
+          "prices": []
+        }
+      ],
+      "prices": [],
+      "packages": [],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    },
+    {
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "access": "public",
+      "summary": "Compare indicative website prices in Kenya for portfolios, business sites, e-commerce, school sites and custom projects. Request your quote.",
+      "headings": [
+        "Find the website you need. See where pricing starts.",
+        "Different website types. Different starting prices.",
+        "Landing Page & Promotional",
+        "Personal Portfolio",
+        "Blog & Magazine & News",
+        "Business & Company",
+        "Construction & Home Services",
+        "School & Education",
+        "Church & Religious Organisation",
+        "Professional Services",
+        "Restaurant & Food Business",
+        "NGO & Charity & Organisation",
+        "Healthcare & Clinic",
+        "Hotel & Tourism & Travel",
+        "Real Estate & Property",
+        "Events & Booking",
+        "Online Store & E-commerce",
+        "Custom Web App & Online Platform",
+        "Website Maintenance & Support",
+        "Other & Not Sure Yet",
+        "A guide first. A clear quotation before work starts."
+      ],
+      "services": [],
+      "prices": [
+        "KSh 6,500",
+        "KSh 8,000",
+        "KSh 12,000",
+        "KSh 13,000",
+        "KSh 15,000",
+        "KSh 16,000",
+        "KSh 18,000",
+        "KSh 22,000",
+        "KSh 25,000",
+        "KSh 30,000",
+        "KSh 50,000+",
+        "KSh 1,500"
+      ],
+      "packages": [
+        {
+          "name": "Landing Page & Promotional",
+          "description": "Focused single-page promotional website.",
+          "includes": [],
+          "prices": [
+            "KSh 6,500"
+          ]
+        },
+        {
+          "name": "Personal Portfolio",
+          "description": "Personal profile, projects and contact.",
+          "includes": [],
+          "prices": [
+            "KSh 8,000"
+          ]
+        },
+        {
+          "name": "Blog & Magazine & News",
+          "description": "Editorial pages and publication layout.",
+          "includes": [],
+          "prices": [
+            "KSh 12,000"
+          ]
+        },
+        {
+          "name": "Business & Company",
+          "description": "A professional website for a small business.",
+          "includes": [],
+          "prices": [
+            "KSh 13,000"
+          ]
+        },
+        {
+          "name": "Construction & Home Services",
+          "description": "Services, project gallery and enquiries.",
+          "includes": [],
+          "prices": [
+            "KSh 13,000"
+          ]
+        },
+        {
+          "name": "School & Education",
+          "description": "Starter informational school website.",
+          "includes": [],
+          "prices": [
+            "KSh 13,000"
+          ]
+        },
+        {
+          "name": "Church & Religious Organisation",
+          "description": "Programmes, events and contact details.",
+          "includes": [],
+          "prices": [
+            "KSh 13,000"
+          ]
+        },
+        {
+          "name": "Professional Services",
+          "description": "Professional profile and lead generation.",
+          "includes": [],
+          "prices": [
+            "KSh 15,000"
+          ]
+        },
+        {
+          "name": "Restaurant & Food Business",
+          "description": "Menu, gallery and enquiry or order links.",
+          "includes": [],
+          "prices": [
+            "KSh 15,000"
+          ]
+        },
+        {
+          "name": "NGO & Charity & Organisation",
+          "description": "Programmes, impact and ways to connect.",
+          "includes": [],
+          "prices": [
+            "KSh 16,000"
+          ]
+        },
+        {
+          "name": "Healthcare & Clinic",
+          "description": "Service information and appointment enquiries.",
+          "includes": [],
+          "prices": [
+            "KSh 18,000"
+          ]
+        },
+        {
+          "name": "Hotel & Tourism & Travel",
+          "description": "Property or travel showcases and enquiries.",
+          "includes": [],
+          "prices": [
+            "KSh 22,000"
+          ]
+        },
+        {
+          "name": "Real Estate & Property",
+          "description": "Property showcase with enquiry links.",
+          "includes": [],
+          "prices": [
+            "KSh 22,000"
+          ]
+        },
+        {
+          "name": "Events & Booking",
+          "description": "Event pages with booking enquiry workflows.",
+          "includes": [],
+          "prices": [
+            "KSh 25,000"
+          ]
+        },
+        {
+          "name": "Online Store & E-commerce",
+          "description": "Starter shop; payments and integrations scoped.",
+          "includes": [],
+          "prices": [
+            "KSh 30,000"
+          ]
+        },
+        {
+          "name": "Custom Web App & Online Platform",
+          "description": "Discovery-based custom platform pricing.",
+          "includes": [],
+          "prices": [
+            "KSh 50,000+"
+          ]
+        },
+        {
+          "name": "Website Maintenance & Support",
+          "description": "Optional recurring care; custom terms apply.",
+          "includes": [],
+          "prices": [
+            "KSh 1,500"
+          ]
+        }
+      ],
+      "faq": [],
+      "contacts": [],
+      "projects": []
+    }
+  ],
+  "contacts": [
+    {
+      "label": "email",
+      "value": "barakareshmy@gmail.com",
+      "href": "mailto:barakareshmy@gmail.com"
+    },
+    {
+      "label": "phone",
+      "value": "0727271122",
+      "href": "tel:0727271122"
+    },
+    {
+      "label": "whatsapp",
+      "value": "+254727271122",
+      "href": "https://wa.me/254727271122"
+    },
+    {
+      "label": "office",
+      "value": "Kenya (KE)",
+      "href": ""
+    },
+    {
+      "label": "location",
+      "value": "Kenya (KE)",
+      "href": ""
+    }
+  ],
+  "entries": [
+    {
+      "id": "e1",
+      "url": "https://orelqum.pages.dev/about.html",
+      "title": "About Orelqumi Technologies | Website Development",
+      "kind": "passage",
+      "name": "Technology with a purpose.",
+      "content": "I’m Gyane Baraka Reshmy, a Web Designer & Developer with 7 years of experience. I build clean, fast and professional websites for brands and businesses in Kenya.",
+      "prices": []
+    },
+    {
+      "id": "e2",
+      "url": "https://orelqum.pages.dev/about.html",
+      "title": "About Orelqumi Technologies | Website Development",
+      "kind": "passage",
+      "name": "More than an online presence.",
+      "content": "I help businesses get online and look credible, from restaurants and care homes to event platforms and digital agencies. We also believe that technology skills should be accessible through real, hands-on learning.",
+      "prices": []
+    },
+    {
+      "id": "e3",
+      "url": "https://orelqum.pages.dev/about.html",
+      "title": "About Orelqumi Technologies | Website Development",
+      "kind": "passage",
+      "name": "More than an online presence.",
+      "content": "Our two divisions are designed to serve both sides of that ambition: Orelqumi Digital builds solutions, while Orelqumi Academy helps people acquire the skills to build their own.",
+      "prices": []
+    },
+    {
+      "id": "e4",
+      "url": "https://orelqum.pages.dev/about.html",
+      "title": "About Orelqumi Technologies | Website Development",
+      "kind": "passage",
+      "name": "What guides our work.",
+      "content": "A straightforward commitment to useful work and respectful partnerships.",
+      "prices": []
+    },
+    {
+      "id": "e5",
+      "url": "https://orelqum.pages.dev/about.html",
+      "title": "About Orelqumi Technologies | Website Development",
+      "kind": "passage",
+      "name": "Craft",
+      "content": "Thoughtful design, usable experiences and attention to detail.",
+      "prices": []
+    },
+    {
+      "id": "e6",
+      "url": "https://orelqum.pages.dev/about.html",
+      "title": "About Orelqumi Technologies | Website Development",
+      "kind": "passage",
+      "name": "Clarity",
+      "content": "Straightforward communication and well-scoped deliverables.",
+      "prices": []
+    },
+    {
+      "id": "e7",
+      "url": "https://orelqum.pages.dev/about.html",
+      "title": "About Orelqumi Technologies | Website Development",
+      "kind": "passage",
+      "name": "Opportunity",
+      "content": "Practical learning that encourages independence and growth.",
+      "prices": []
+    },
+    {
+      "id": "e8",
+      "url": "https://orelqum.pages.dev/about.html",
+      "title": "About Orelqumi Technologies | Website Development",
+      "kind": "passage",
+      "name": "Ready to build what’s next?",
+      "content": "Tell us what you need, or discover practical technology training designed around real projects.",
+      "prices": []
+    },
+    {
+      "id": "e9",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "service",
+      "name": "Web development fundamentals",
+      "content": "Web development fundamentals Learn how the web works and build a first responsive page. Explore →"
+    },
+    {
+      "id": "e10",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "service",
+      "name": "Front-end development",
+      "content": "Front-end development Progress through HTML, CSS, JavaScript and modern front-end practices. Explore →"
+    },
+    {
+      "id": "e11",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "service",
+      "name": "Website building for businesses",
+      "content": "Website building for businesses Plan, create and publish a useful business website. Explore →"
+    },
+    {
+      "id": "e12",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Learn the skills to create on the web.",
+      "content": "Practical web development education for beginners, entrepreneurs and aspiring developers.",
+      "prices": []
+    },
+    {
+      "id": "e13",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Learn by doing.",
+      "content": "Our curriculum is designed around projects, not just theory. Develop foundations in HTML, CSS and JavaScript, learn how to publish websites and build a portfolio of practical work.",
+      "prices": []
+    },
+    {
+      "id": "e14",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Learn by doing.",
+      "content": "Beginner-friendly starting points",
+      "prices": []
+    },
+    {
+      "id": "e15",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Learn by doing.",
+      "content": "Project-based exercises",
+      "prices": []
+    },
+    {
+      "id": "e16",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Learn by doing.",
+      "content": "Flexible online learning enquiries",
+      "prices": []
+    },
+    {
+      "id": "e17",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Learn by doing.",
+      "content": "Guidance on building your own portfolio",
+      "prices": []
+    },
+    {
+      "id": "e18",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Popular learning pathways.",
+      "content": "Pick a starting point that matches your goals.",
+      "prices": []
+    },
+    {
+      "id": "e19",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Web development fundamentals",
+      "content": "Learn how the web works and build a first responsive page.",
+      "prices": []
+    },
+    {
+      "id": "e20",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Front-end development",
+      "content": "Progress through HTML, CSS, JavaScript and modern front-end practices.",
+      "prices": []
+    },
+    {
+      "id": "e21",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Website building for businesses",
+      "content": "Plan, create and publish a useful business website.",
+      "prices": []
+    },
+    {
+      "id": "e22",
+      "url": "https://orelqum.pages.dev/academy.html",
+      "title": "Learn Web Development | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Start building your skills.",
+      "content": "Tell us your preferred course and learning format. We’ll help you identify the next step.",
+      "prices": []
+    },
+    {
+      "id": "e23",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Build Your Website. See Your Estimated Price.",
+      "content": "Choose your website type, pages, optional features and maintenance plan. Your estimate updates instantly, and you can send the exact selection to our quotation form.",
+      "prices": []
+    },
+    {
+      "id": "e24",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "1. What type of website do you need?",
+      "prices": []
+    },
+    {
+      "id": "e25",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "2. How many pages?",
+      "prices": []
+    },
+    {
+      "id": "e26",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "Booking / appointment system Indicative add-on for a basic booking feature + KSh 5,000",
+      "prices": [
+        "KSh 5,000"
+      ]
+    },
+    {
+      "id": "e27",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "Advanced photo gallery Enhanced photo and portfolio presentation + KSh 2,000",
+      "prices": [
+        "KSh 2,000"
+      ]
+    },
+    {
+      "id": "e28",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "No maintenance",
+      "prices": []
+    },
+    {
+      "id": "e29",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "Basic Care KSh 1,500 / month",
+      "prices": [
+        "KSh 1,500 / month"
+      ]
+    },
+    {
+      "id": "e30",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "Business Care KSh 3,000 / month",
+      "prices": [
+        "KSh 3,000 / month"
+      ]
+    },
+    {
+      "id": "e31",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "Indicative website development cost",
+      "prices": []
+    },
+    {
+      "id": "e32",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "This is an illustrative estimate, not a binding quotation. Hosting, domains, payment gateways, premium licences and advanced systems are excluded. Final scope and prices are confirmed after consultation.",
+      "prices": []
+    },
+    {
+      "id": "e33",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Choose your requirements",
+      "content": "Your choices are transferred through the quotation link. No information is sent until you prepare and send your enquiry.",
+      "prices": []
+    },
+    {
+      "id": "e34",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Customise",
+      "content": "Choose the website type, page count and features that best represent your idea.",
+      "prices": []
+    },
+    {
+      "id": "e35",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Review",
+      "content": "See the indicative total and any optional monthly maintenance.",
+      "prices": []
+    },
+    {
+      "id": "e36",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Enquire",
+      "content": "Transfer your selections and estimate to the Orelqumi quotation form.",
+      "prices": []
+    },
+    {
+      "id": "e37",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "passage",
+      "name": "Agree",
+      "content": "Confirm the final scope and price with Orelqumi before work begins.",
+      "prices": []
+    },
+    {
+      "id": "e38",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Start a conversation or request a meeting.",
+      "content": "Use this page for website enquiries, academy questions, Google Meet sessions, WhatsApp calls or local in-person meetings.",
+      "prices": []
+    },
+    {
+      "id": "e39",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Fields marked * are required.",
+      "prices": []
+    },
+    {
+      "id": "e40",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Email address *",
+      "prices": []
+    },
+    {
+      "id": "e41",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Phone or WhatsApp",
+      "prices": []
+    },
+    {
+      "id": "e42",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Enquiry topic *",
+      "prices": []
+    },
+    {
+      "id": "e43",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Preferred contact method *",
+      "prices": []
+    },
+    {
+      "id": "e44",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Preferred meeting type",
+      "prices": []
+    },
+    {
+      "id": "e45",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Preferred day or time",
+      "prices": []
+    },
+    {
+      "id": "e46",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Important website features",
+      "prices": []
+    },
+    {
+      "id": "e47",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Best time to contact you",
+      "prices": []
+    },
+    {
+      "id": "e48",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Best way to contact you",
+      "prices": []
+    },
+    {
+      "id": "e49",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Preferred launch date (optional)",
+      "prices": []
+    },
+    {
+      "id": "e50",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "When do you need the website?",
+      "prices": []
+    },
+    {
+      "id": "e51",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Estimated budget (KES)",
+      "prices": []
+    },
+    {
+      "id": "e52",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Number of pages",
+      "prices": []
+    },
+    {
+      "id": "e53",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Type of website needed (if applicable)",
+      "prices": []
+    },
+    {
+      "id": "e54",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Help us understand what you need before we prepare a quotation.",
+      "prices": []
+    },
+    {
+      "id": "e55",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Your message *",
+      "prices": []
+    },
+    {
+      "id": "e56",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "I agree to share these details to receive a response about my enquiry. *",
+      "prices": []
+    },
+    {
+      "id": "e57",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Send us a message",
+      "content": "Your enquiry is sent securely to the Orelqumi client management system. No email application is required.",
+      "prices": []
+    },
+    {
+      "id": "e58",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Choose the style that works for you.",
+      "content": "Google Meet for remote project or academy consultations.",
+      "prices": []
+    },
+    {
+      "id": "e59",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Choose the style that works for you.",
+      "content": "WhatsApp voice or video call for quick communication.",
+      "prices": []
+    },
+    {
+      "id": "e60",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Choose the style that works for you.",
+      "content": "Phone consultation for fast follow-up.",
+      "prices": []
+    },
+    {
+      "id": "e61",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Choose the style that works for you.",
+      "content": "Local in-person meeting for face-to-face planning.",
+      "prices": []
+    },
+    {
+      "id": "e62",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Choose the style that works for you.",
+      "content": "Submit your enquiry using this form. We will review it privately and respond using your preferred contact details.",
+      "prices": []
+    },
+    {
+      "id": "e63",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Official Orelqumi contacts",
+      "content": "Contact Gyane Baraka Reshmy, Web Designer & Developer, based in Kenya.",
+      "prices": []
+    },
+    {
+      "id": "e64",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "service",
+      "name": "Web Development Fundamentals",
+      "content": "Beginner Web Development Fundamentals Understand websites, HTML structure and your first web pages. Enquire about this course →"
+    },
+    {
+      "id": "e65",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "service",
+      "name": "HTML & CSS Mastery",
+      "content": "Beginner HTML & CSS Mastery Build beautiful, responsive layouts and accessible interfaces. Enquire about this course →"
+    },
+    {
+      "id": "e66",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "service",
+      "name": "JavaScript Essentials",
+      "content": "Intermediate JavaScript Essentials Use JavaScript for dynamic content and browser interactions. Enquire about this course →"
+    },
+    {
+      "id": "e67",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "service",
+      "name": "WordPress Website Building",
+      "content": "Beginner WordPress Website Building Build and maintain sites through a content management system. Enquire about this course →"
+    },
+    {
+      "id": "e68",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "service",
+      "name": "Front-end Development Pathway",
+      "content": "Progressive Front-end Development Pathway Combine layout, interactivity and deployment into portfolio projects. Enquire about this course →"
+    },
+    {
+      "id": "e69",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "service",
+      "name": "Website Launch & Freelancing",
+      "content": "Practical Website Launch & Freelancing Learn discovery, estimation, deployment and client handover basics. Enquire about this course →"
+    },
+    {
+      "id": "e70",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Practical courses for digital creators.",
+      "content": "Explore learning pathways designed for people who want to build websites and deliver real projects.",
+      "prices": []
+    },
+    {
+      "id": "e71",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Find your learning pathway.",
+      "content": "Course schedules, fees, duration and class availability are supplied upon enquiry.",
+      "prices": []
+    },
+    {
+      "id": "e72",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Web Development Fundamentals",
+      "content": "Understand websites, HTML structure and your first web pages.",
+      "prices": []
+    },
+    {
+      "id": "e73",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "passage",
+      "name": "HTML & CSS Mastery",
+      "content": "Build beautiful, responsive layouts and accessible interfaces.",
+      "prices": []
+    },
+    {
+      "id": "e74",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "passage",
+      "name": "JavaScript Essentials",
+      "content": "Use JavaScript for dynamic content and browser interactions.",
+      "prices": []
+    },
+    {
+      "id": "e75",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "passage",
+      "name": "WordPress Website Building",
+      "content": "Build and maintain sites through a content management system.",
+      "prices": []
+    },
+    {
+      "id": "e76",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Front-end Development Pathway",
+      "content": "Combine layout, interactivity and deployment into portfolio projects.",
+      "prices": []
+    },
+    {
+      "id": "e77",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Website Launch & Freelancing",
+      "content": "Learn discovery, estimation, deployment and client handover basics.",
+      "prices": []
+    },
+    {
+      "id": "e78",
+      "url": "https://orelqum.pages.dev/courses.html",
+      "title": "Web Design & Coding Courses | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Learning that fits your goals.",
+      "content": "Register your interest in online sessions, private coaching or future in-person classes. Available formats and locations will be confirmed before any booking or payment.",
+      "prices": []
+    },
+    {
+      "id": "e79",
+      "url": "https://orelqum.pages.dev/dashboard-login.html",
+      "title": "Client Portal Sign In | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Your projects, invoices and payments. In one place.",
+      "content": "Sign in to review your active websites, monitor progress, pay approved invoices and check verified Paystack transactions.",
+      "prices": []
+    },
+    {
+      "id": "e80",
+      "url": "https://orelqum.pages.dev/dashboard-login.html",
+      "title": "Client Portal Sign In | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Your projects, invoices and payments. In one place.",
+      "content": "Email address",
+      "prices": []
+    },
+    {
+      "id": "e81",
+      "url": "https://orelqum.pages.dev/dashboard-login.html",
+      "title": "Client Portal Sign In | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Your projects, invoices and payments. In one place.",
+      "content": "New customer? Your Orelqumi project manager creates your account after your project is agreed. Contact Orelqumi .",
+      "prices": []
+    },
+    {
+      "id": "e82",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "Business & corporate websites",
+      "content": "Business & corporate websites Credible websites that present your organisation clearly. Learn more →"
+    },
+    {
+      "id": "e83",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "Schools & institutions",
+      "content": "Schools & institutions Engaging platforms for admissions, information and community. Learn more →"
+    },
+    {
+      "id": "e84",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "E-commerce solutions",
+      "content": "E-commerce solutions Online product catalogues and purchasing experiences. Learn more →"
+    },
+    {
+      "id": "e85",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "Home & local services",
+      "content": "Home & local services Lead-generating websites for service professionals. Learn more →"
+    },
+    {
+      "id": "e86",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "Website redesign",
+      "content": "Website redesign Refresh dated websites with clearer user journeys. Learn more →"
+    },
+    {
+      "id": "e87",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "Ongoing support",
+      "content": "Ongoing support Hosting guidance, content updates and maintenance. Learn more →"
+    },
+    {
+      "id": "e88",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "01 · Discover",
+      "content": "01 · Discover We understand your audience, goals and constraints."
+    },
+    {
+      "id": "e89",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "02 · Design",
+      "content": "02 · Design We plan pages, content and visual direction."
+    },
+    {
+      "id": "e90",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "03 · Develop",
+      "content": "03 · Develop We build and test across devices."
+    },
+    {
+      "id": "e91",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "service",
+      "name": "04 · Launch",
+      "content": "04 · Launch We prepare the site for handover and support."
+    },
+    {
+      "id": "e92",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Digital experiences that work harder.",
+      "content": "Professional websites and digital platforms built for organisations that want to grow.",
+      "prices": []
+    },
+    {
+      "id": "e93",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Built around your business goals.",
+      "content": "We create modern, responsive websites that make it easier for customers, students and communities to find the information and services they need.",
+      "prices": []
+    },
+    {
+      "id": "e94",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Built around your business goals.",
+      "content": "Business and institutional websites",
+      "prices": []
+    },
+    {
+      "id": "e95",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Built around your business goals.",
+      "content": "Online shops and product showcases",
+      "prices": []
+    },
+    {
+      "id": "e96",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Built around your business goals.",
+      "content": "Landing pages and personal portfolios",
+      "prices": []
+    },
+    {
+      "id": "e97",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Built around your business goals.",
+      "content": "Redesigns and ongoing support",
+      "prices": []
+    },
+    {
+      "id": "e98",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Solutions for the real world.",
+      "content": "From a professional profile to a complete customer-facing website.",
+      "prices": []
+    },
+    {
+      "id": "e99",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Business & corporate websites",
+      "content": "Credible websites that present your organisation clearly.",
+      "prices": []
+    },
+    {
+      "id": "e100",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Schools & institutions",
+      "content": "Engaging platforms for admissions, information and community.",
+      "prices": []
+    },
+    {
+      "id": "e101",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "E-commerce solutions",
+      "content": "Online product catalogues and purchasing experiences.",
+      "prices": []
+    },
+    {
+      "id": "e102",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Home & local services",
+      "content": "Lead-generating websites for service professionals.",
+      "prices": []
+    },
+    {
+      "id": "e103",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Website redesign",
+      "content": "Refresh dated websites with clearer user journeys.",
+      "prices": []
+    },
+    {
+      "id": "e104",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Ongoing support",
+      "content": "Hosting guidance, content updates and maintenance.",
+      "prices": []
+    },
+    {
+      "id": "e105",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "How we deliver.",
+      "content": "A structured process with transparent decisions at every stage.",
+      "prices": []
+    },
+    {
+      "id": "e106",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "01 · Discover",
+      "content": "We understand your audience, goals and constraints.",
+      "prices": []
+    },
+    {
+      "id": "e107",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "02 · Design",
+      "content": "We plan pages, content and visual direction.",
+      "prices": []
+    },
+    {
+      "id": "e108",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "03 · Develop",
+      "content": "We build and test across devices.",
+      "prices": []
+    },
+    {
+      "id": "e109",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "04 · Launch",
+      "content": "We prepare the site for handover and support.",
+      "prices": []
+    },
+    {
+      "id": "e110",
+      "url": "https://orelqum.pages.dev/digital.html",
+      "title": "Website Design & Development | Orelqumi Digital",
+      "kind": "passage",
+      "name": "Bring your project to life.",
+      "content": "Tell us the type of website, essential features and your preferred timeline.",
+      "prices": []
+    },
+    {
+      "id": "e111",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Start your learning journey.",
+      "content": "Register your interest in an Orelqumi Academy course and choose the support style that suits you.",
+      "prices": []
+    },
+    {
+      "id": "e112",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "Fields marked * are required.",
+      "prices": []
+    },
+    {
+      "id": "e113",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "Email address *",
+      "prices": []
+    },
+    {
+      "id": "e114",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "Phone or WhatsApp",
+      "prices": []
+    },
+    {
+      "id": "e115",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "Course of interest *",
+      "prices": []
+    },
+    {
+      "id": "e116",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "Preferred learning mode *",
+      "prices": []
+    },
+    {
+      "id": "e117",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "Support or consultation style",
+      "prices": []
+    },
+    {
+      "id": "e118",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "Previous experience",
+      "prices": []
+    },
+    {
+      "id": "e119",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "Questions or learning goals",
+      "prices": []
+    },
+    {
+      "id": "e120",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "I agree to share these details to receive a response about my enquiry. *",
+      "prices": []
+    },
+    {
+      "id": "e121",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Training enquiry",
+      "content": "Your enquiry is sent securely to the Orelqumi client management system. No email application is required.",
+      "prices": []
+    },
+    {
+      "id": "e122",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Flexible ways to start.",
+      "content": "Google Meet orientation calls for remote learners.",
+      "prices": []
+    },
+    {
+      "id": "e123",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Flexible ways to start.",
+      "content": "WhatsApp consultation for quick course guidance.",
+      "prices": []
+    },
+    {
+      "id": "e124",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Flexible ways to start.",
+      "content": "Private coaching if you want a more personalised route.",
+      "prices": []
+    },
+    {
+      "id": "e125",
+      "url": "https://orelqum.pages.dev/enrol.html",
+      "title": "Enrol for Web Development Training | Orelqumi Academy",
+      "kind": "passage",
+      "name": "Flexible ways to start.",
+      "content": "Online-first setup with room for future in-person support.",
+      "prices": []
+    },
+    {
+      "id": "e126",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "faq",
+      "name": "How much does a website cost?",
+      "content": "Prices depend on the type of website and features. Portfolio websites start at KSh 8,000, business websites at KSh 13,000 and online stores at KSh 30,000. A final quote follows project scoping."
+    },
+    {
+      "id": "e127",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "faq",
+      "name": "Can I request a custom website?",
+      "content": "Yes. Tell us what you need through the quotation form, and we can review the requirements for a tailored proposal."
+    },
+    {
+      "id": "e128",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "faq",
+      "name": "Can I estimate my budget first?",
+      "content": "Yes. Our Build Your Website calculator lets you choose pages and features to see an indicative starting estimate."
+    },
+    {
+      "id": "e129",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "faq",
+      "name": "Do you offer website maintenance?",
+      "content": "Optional monthly website care is available. Maintenance pricing and inclusions are confirmed separately from development."
+    },
+    {
+      "id": "e130",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "project",
+      "name": "Safi Nourish Co",
+      "content": "Safi Nourish Co · Website Development · A product-focused website presenting cooking tallow, with clear product information and shopping options. · https://safi-nourish-co.pages.dev/"
+    },
+    {
+      "id": "e131",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "project",
+      "name": "Savens Adult Family Home",
+      "content": "Savens Adult Family Home · Website Development · A residential care website introducing services, the home environment and ways for families to get in touch. · https://savensadultfamilyhome.github.io/contact.html"
+    },
+    {
+      "id": "e132",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "project",
+      "name": "HIT Kenya",
+      "content": "HIT Kenya · Website Development · Branding · An events and entertainment platform featuring creator experiences, marketplace services and ticketing information. · https://hitkenyaevents-debug.github.io/hit_kenya/index.html"
+    },
+    {
+      "id": "e133",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "project",
+      "name": "Nuga Best (Thika Road, Nairobi)",
+      "content": "Nuga Best (Thika Road, Nairobi) · Website Development · A wellness website highlighting therapy sessions, equipment and booking information. · https://nugabestnairobithikaroad-stack.github.io/nuga-best/"
+    },
+    {
+      "id": "e134",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "project",
+      "name": "Tusonge Digital",
+      "content": "Tusonge Digital · Website Development · A digital-services website introducing business technology, creative services and ways to start a project. · https://tusongedigital.co.ke/"
+    },
+    {
+      "id": "e135",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Portfolio site",
+      "content": "PERSONAL Portfolio site Show your experience, services or creative work online. KSh 8,000 from Request a quote →",
+      "prices": [
+        "KSh 8,000"
+      ]
+    },
+    {
+      "id": "e136",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Business site",
+      "content": "BUSINESS Business site Give your business a stronger, more professional online home. KSh 13,000 from Request a quote →",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e137",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Online store",
+      "content": "COMMERCE Online store Build a product showcase and a shopping experience. KSh 30,000 from Request a quote →",
+      "prices": [
+        "KSh 30,000"
+      ]
+    },
+    {
+      "id": "e138",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Your next big idea deserves a remarkable website.",
+      "content": "Looking for a web developer? We create considered websites for businesses, professionals, online stores, schools and organisations. Tell us what you're building — we'll help you find the right solution.",
+      "prices": []
+    },
+    {
+      "id": "e139",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Built around what you need.",
+      "content": "A focused set of website solutions — each with its own purpose, scope and starting point.",
+      "prices": []
+    },
+    {
+      "id": "e140",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Business websites",
+      "content": "Professional sites for companies, entrepreneurs, consultants and service providers.",
+      "prices": []
+    },
+    {
+      "id": "e141",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Online stores",
+      "content": "Product-led shopping experiences for businesses ready to sell through the web.",
+      "prices": []
+    },
+    {
+      "id": "e142",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Personal portfolios",
+      "content": "A polished online identity for creatives, professionals and independent talent.",
+      "prices": []
+    },
+    {
+      "id": "e143",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Schools & organisations",
+      "content": "Clear, accessible websites for education, non-profits and growing institutions.",
+      "prices": []
+    },
+    {
+      "id": "e144",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Featured Work",
+      "content": "Explore a selection of websites developed for businesses, service providers and digital platforms.",
+      "prices": []
+    },
+    {
+      "id": "e145",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Safi Nourish Co",
+      "content": "Website Development",
+      "prices": []
+    },
+    {
+      "id": "e146",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Safi Nourish Co",
+      "content": "A product-focused website presenting cooking tallow, with clear product information and shopping options.",
+      "prices": []
+    },
+    {
+      "id": "e148",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Savens Adult Family Home",
+      "content": "A residential care website introducing services, the home environment and ways for families to get in touch.",
+      "prices": []
+    },
+    {
+      "id": "e149",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "HIT Kenya",
+      "content": "Website Development · Branding",
+      "prices": []
+    },
+    {
+      "id": "e150",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "HIT Kenya",
+      "content": "An events and entertainment platform featuring creator experiences, marketplace services and ticketing information.",
+      "prices": []
+    },
+    {
+      "id": "e152",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Nuga Best (Thika Road, Nairobi)",
+      "content": "A wellness website highlighting therapy sessions, equipment and booking information.",
+      "prices": []
+    },
+    {
+      "id": "e154",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Tusonge Digital",
+      "content": "A digital-services website introducing business technology, creative services and ways to start a project.",
+      "prices": []
+    },
+    {
+      "id": "e155",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Invest in the right online presence.",
+      "content": "Transparent indicative development fees. Your final quote depends on project requirements, features and integrations.",
+      "prices": []
+    },
+    {
+      "id": "e156",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Portfolio site",
+      "content": "Show your experience, services or creative work online.",
+      "prices": []
+    },
+    {
+      "id": "e157",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Business site",
+      "content": "Give your business a stronger, more professional online home.",
+      "prices": []
+    },
+    {
+      "id": "e158",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Online store",
+      "content": "Build a product showcase and a shopping experience.",
+      "prices": []
+    },
+    {
+      "id": "e159",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Online store",
+      "content": "Not sure which package fits? Build an indicative estimate with your own pages and features.",
+      "prices": []
+    },
+    {
+      "id": "e160",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "From first conversation to launch.",
+      "content": "Simple steps, clear expectations and a website built around the people who will use it.",
+      "prices": []
+    },
+    {
+      "id": "e161",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Discover",
+      "content": "Tell us your business goals, audience and website idea.",
+      "prices": []
+    },
+    {
+      "id": "e162",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Plan",
+      "content": "We agree the pages, features, scope and quotation.",
+      "prices": []
+    },
+    {
+      "id": "e163",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Build",
+      "content": "Your website takes shape and is reviewed before launch.",
+      "prices": []
+    },
+    {
+      "id": "e164",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Launch & support",
+      "content": "We publish the approved site and discuss ongoing care.",
+      "prices": []
+    },
+    {
+      "id": "e165",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Digital support that moves with you.",
+      "content": "Orelqumi Digital helps you build your presence. Orelqumi Academy supports people who want to learn how the web works. Together, they make technology more approachable.",
+      "prices": []
+    },
+    {
+      "id": "e166",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "A few things worth knowing.",
+      "content": "If you have a different question, our contact page is the best place to start.",
+      "prices": []
+    },
+    {
+      "id": "e171",
+      "url": "https://orelqum.pages.dev/",
+      "title": "Professional Website Design & Development | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Let's build something worth visiting.",
+      "content": "Share what you have in mind. We'll help you take the next step towards a website that feels right for your brand.",
+      "prices": []
+    },
+    {
+      "id": "e172",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "Safi Nourish Co",
+      "content": "Safi Nourish Co · A digital presence for Safi Nourish Co. · https://safi-nourish-co.pages.dev/"
+    },
+    {
+      "id": "e173",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "Savens Adult Family Home",
+      "content": "Savens Adult Family Home · An informational website for Savens Adult Family Home. · https://savensadultfamilyhome.github.io/contact.html"
+    },
+    {
+      "id": "e174",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "HIT Kenya Events",
+      "content": "HIT Kenya Events · An online destination for HIT Kenya Events. · https://hitkenyaevents-debug.github.io/hit_kenya/index.html"
+    },
+    {
+      "id": "e175",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "Nuga Best (Nairobi, Thika Road)",
+      "content": "Nuga Best (Nairobi, Thika Road) · A website for Nuga Best Nairobi, Thika Road. · https://nugabestnairobithikaroad-stack.github.io/nuga-best/"
+    },
+    {
+      "id": "e176",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "Tusonge Digital",
+      "content": "Tusonge Digital · The online presence of Tusonge Digital. · https://tusongedigital.co.ke/"
+    },
+    {
+      "id": "e177",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "Safi Nourish Co",
+      "content": "Safi Nourish Co · Website Development · A website presenting Safi Nourish Co and its nourishment products. · https://safi-nourish-co.pages.dev/"
+    },
+    {
+      "id": "e178",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "Savens Adult Family Home",
+      "content": "Savens Adult Family Home · Website Development · An informational website outlining adult family home services and contact options. · https://savensadultfamilyhome.github.io/contact.html"
+    },
+    {
+      "id": "e179",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "HIT Kenya",
+      "content": "HIT Kenya · Website Development · Branding · An events and entertainment platform with media, marketplace and ticket verification features. · https://hitkenyaevents-debug.github.io/hit_kenya/index.html"
+    },
+    {
+      "id": "e180",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "Nuga Best (Thika Road, Nairobi)",
+      "content": "Nuga Best (Thika Road, Nairobi) · Website Development · A website introducing Nuga Best Thika Road and its wellness offerings. · https://nugabestnairobithikaroad-stack.github.io/nuga-best/"
+    },
+    {
+      "id": "e181",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "project",
+      "name": "Tusonge Digital",
+      "content": "Tusonge Digital · Website Development · A website presenting Tusonge Digital and its digital services. · https://tusongedigital.co.ke/"
+    },
+    {
+      "id": "e182",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "A portfolio built on clear outcomes.",
+      "content": "Websites for brands and organisations I’ve helped bring online.",
+      "prices": []
+    },
+    {
+      "id": "e183",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Brands I've Helped Get Online.",
+      "content": "Explore these Orelqumi website projects. Use Visit Site to open each website.",
+      "prices": []
+    },
+    {
+      "id": "e184",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Safi Nourish Co",
+      "content": "A digital presence for Safi Nourish Co.",
+      "prices": []
+    },
+    {
+      "id": "e185",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Savens Adult Family Home",
+      "content": "An informational website for Savens Adult Family Home.",
+      "prices": []
+    },
+    {
+      "id": "e186",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "HIT Kenya Events",
+      "content": "An online destination for HIT Kenya Events.",
+      "prices": []
+    },
+    {
+      "id": "e187",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Nuga Best (Nairobi, Thika Road)",
+      "content": "A website for Nuga Best Nairobi, Thika Road.",
+      "prices": []
+    },
+    {
+      "id": "e188",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Tusonge Digital",
+      "content": "The online presence of Tusonge Digital.",
+      "prices": []
+    },
+    {
+      "id": "e189",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Featured Work",
+      "content": "Selected websites developed for businesses and organisations.",
+      "prices": []
+    },
+    {
+      "id": "e190",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Safi Nourish Co",
+      "content": "Website Development",
+      "prices": []
+    },
+    {
+      "id": "e191",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Safi Nourish Co",
+      "content": "A website presenting Safi Nourish Co and its nourishment products.",
+      "prices": []
+    },
+    {
+      "id": "e193",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Savens Adult Family Home",
+      "content": "An informational website outlining adult family home services and contact options.",
+      "prices": []
+    },
+    {
+      "id": "e194",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "HIT Kenya",
+      "content": "Website Development · Branding",
+      "prices": []
+    },
+    {
+      "id": "e195",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "HIT Kenya",
+      "content": "An events and entertainment platform with media, marketplace and ticket verification features.",
+      "prices": []
+    },
+    {
+      "id": "e197",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Nuga Best (Thika Road, Nairobi)",
+      "content": "A website introducing Nuga Best Thika Road and its wellness offerings.",
+      "prices": []
+    },
+    {
+      "id": "e199",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Tusonge Digital",
+      "content": "A website presenting Tusonge Digital and its digital services.",
+      "prices": []
+    },
+    {
+      "id": "e200",
+      "url": "https://orelqum.pages.dev/portfolio.html",
+      "title": "Website Design Portfolio & Demo Projects | Orelqumi",
+      "kind": "passage",
+      "name": "Have a similar idea?",
+      "content": "Describe your project and let us discuss what a successful launch could look like.",
+      "prices": []
+    },
+    {
+      "id": "e201",
+      "url": "https://orelqum.pages.dev/privacy.html",
+      "title": "Privacy Policy | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Privacy and enquiry information.",
+      "content": "How Orelqumi handles website enquiries and personal details.",
+      "prices": []
+    },
+    {
+      "id": "e202",
+      "url": "https://orelqum.pages.dev/privacy.html",
+      "title": "Privacy Policy | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "What this website does",
+      "content": "When you submit an enquiry, the details you provide are transmitted to Orelqumi’s Cloudflare-hosted enquiry service and stored in its restricted-access CRM database. Your information is used to respond to your enquiry and manage potential website or training engagements.",
+      "prices": []
+    },
+    {
+      "id": "e203",
+      "url": "https://orelqum.pages.dev/privacy.html",
+      "title": "Privacy Policy | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Information you may share",
+      "content": "Depending on the enquiry, you may include your name, contact details, country, project requirements, course interest and any message you write.",
+      "prices": []
+    },
+    {
+      "id": "e204",
+      "url": "https://orelqum.pages.dev/privacy.html",
+      "title": "Privacy Policy | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "External providers",
+      "content": "Photographs are loaded from Unsplash image servers, and fonts from Google Fonts. Those services may receive ordinary browser request information under their respective privacy policies.",
+      "prices": []
+    },
+    {
+      "id": "e205",
+      "url": "https://orelqum.pages.dev/privacy.html",
+      "title": "Privacy Policy | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Before launching publicly",
+      "content": "Enquiries are available to authorised Orelqumi administrators in the client management system. You may contact Orelqumi to request access, correction or deletion of submitted enquiry information. This notice should be reviewed and completed with contact details, an explicit retention schedule and any other disclosures required by applicable privacy laws before launching the service publicly.",
+      "prices": []
+    },
+    {
+      "id": "e206",
+      "url": "https://orelqum.pages.dev/privacy.html",
+      "title": "Privacy Policy | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Before launching publicly",
+      "content": "Contact us →",
+      "prices": []
+    },
+    {
+      "id": "e207",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Tell us about your website project.",
+      "content": "Select a website category or use the interactive calculator to prepare a detailed estimate, then share your goals and preferred meeting style.",
+      "prices": []
+    },
+    {
+      "id": "e208",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Fields marked * are required.",
+      "prices": []
+    },
+    {
+      "id": "e209",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Email address *",
+      "prices": []
+    },
+    {
+      "id": "e210",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Phone or WhatsApp",
+      "prices": []
+    },
+    {
+      "id": "e211",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Business or organisation",
+      "prices": []
+    },
+    {
+      "id": "e212",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Type of website needed *",
+      "prices": []
+    },
+    {
+      "id": "e213",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "What would you like us to do? *",
+      "prices": []
+    },
+    {
+      "id": "e214",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Important website features",
+      "prices": []
+    },
+    {
+      "id": "e215",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Best time to contact you",
+      "prices": []
+    },
+    {
+      "id": "e216",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Best way to contact you",
+      "prices": []
+    },
+    {
+      "id": "e217",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Preferred launch date (optional)",
+      "prices": []
+    },
+    {
+      "id": "e218",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "When do you need the website?",
+      "prices": []
+    },
+    {
+      "id": "e219",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Estimated budget (KES) *",
+      "prices": []
+    },
+    {
+      "id": "e220",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Number of pages *",
+      "prices": []
+    },
+    {
+      "id": "e221",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Help us understand what you need before we prepare a quotation.",
+      "prices": []
+    },
+    {
+      "id": "e222",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Preferred meeting type",
+      "prices": []
+    },
+    {
+      "id": "e223",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Preferred meeting day or time",
+      "prices": []
+    },
+    {
+      "id": "e224",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Describe your project *",
+      "prices": []
+    },
+    {
+      "id": "e225",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "I agree to share these details to receive a response about my enquiry. *",
+      "prices": []
+    },
+    {
+      "id": "e226",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Project details",
+      "content": "Your enquiry is sent securely to the Orelqumi client management system. No email application is required.",
+      "prices": []
+    },
+    {
+      "id": "e227",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Choose how you want the project discussion to happen.",
+      "content": "Google Meet for discovery sessions and international clients.",
+      "prices": []
+    },
+    {
+      "id": "e228",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Choose how you want the project discussion to happen.",
+      "content": "Local in-person meetings for face-to-face project planning.",
+      "prices": []
+    },
+    {
+      "id": "e229",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Choose how you want the project discussion to happen.",
+      "content": "WhatsApp or phone consultations for quicker conversations.",
+      "prices": []
+    },
+    {
+      "id": "e230",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Choose how you want the project discussion to happen.",
+      "content": "Email-only enquiries if you want to start quietly.",
+      "prices": []
+    },
+    {
+      "id": "e231",
+      "url": "https://orelqum.pages.dev/quote.html",
+      "title": "Request a Website Development Quote | Orelqumi",
+      "kind": "passage",
+      "name": "Already received a final quote?",
+      "content": "Only pay after Orelqumi confirms the project scope, invoice reference and amount.",
+      "prices": []
+    },
+    {
+      "id": "e232",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "faq",
+      "name": "Is KSh 13,000 a monthly payment?",
+      "content": "No. It is the one-time starting development fee for the Starter School package.",
+      "swahili": "Hapana. Hii ni ada ya kuanzia inayolipwa mara moja kwa kifurushi cha Starter School."
+    },
+    {
+      "id": "e233",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "faq",
+      "name": "Is hosting included?",
+      "content": "No. Domain registration, hosting and third-party service fees are priced separately unless your written quotation states otherwise.",
+      "swahili": "Hapana. Usajili wa kikoa, hosting na ada za huduma za wahusika wengine zina bei tofauti, isipokuwa nukuu yako ya maandishi iseme vinginevyo."
+    },
+    {
+      "id": "e234",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "faq",
+      "name": "Can we add an online admission portal?",
+      "content": "Yes, this can be assessed as an additional project. Custom application workflows and student management systems are not part of the basic package.",
+      "swahili": "Ndiyo, hili linaweza kutathminiwa kama mradi wa ziada. Mifumo maalum ya maombi na usimamizi wa wanafunzi haijajumuishwa kwenye kifurushi cha msingi."
+    },
+    {
+      "id": "e235",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "faq",
+      "name": "Do we have to subscribe to maintenance?",
+      "content": "No. Maintenance is optional. You can request it after your website is launched.",
+      "swahili": "Hapana. Matengenezo ni ya hiari. Unaweza kuyaomba baada ya tovuti yako kuzinduliwa."
+    },
+    {
+      "id": "e236",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "faq",
+      "name": "Can we discuss the project online?",
+      "content": "Yes. Request a Google Meet, phone, WhatsApp or local in-person consultation through the enquiry form. Meeting times are confirmed manually.",
+      "swahili": "Ndiyo. Omba mkutano kupitia Google Meet, simu, WhatsApp au ana kwa ana kupitia fomu ya mawasiliano. Muda wa mkutano utathibitishwa na timu."
+    },
+    {
+      "id": "e237",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "package",
+      "name": "Starter School",
+      "content": "Starter Starter School For nursery schools and smaller institutions. KSh 13,000 one-time Up to 5 informational pages Responsive mobile-friendly design School profile and programmes Photo gallery Contact and admissions enquiry links Basic on-page SEO setup Choose Starter →",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e238",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "package",
+      "name": "Standard School",
+      "content": "Popular choice Standard School For growing primary and secondary schools. KSh 22,000 one-time Up to 10 informational pages Everything in Starter News and announcements section Events calendar Staff profiles Downloadable school documents Configured admissions enquiry form Choose Standard →",
+      "prices": [
+        "KSh 22,000"
+      ]
+    },
+    {
+      "id": "e239",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "package",
+      "name": "Premium School",
+      "content": "Custom Premium School For established schools and colleges. KSh 40,000+ starting price Custom-designed institutional website Content management options Advanced admissions features School news and media management Integrations quoted to requirements Extended testing and launch support Choose Premium →",
+      "prices": [
+        "KSh 40,000+"
+      ]
+    },
+    {
+      "id": "e240",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "package",
+      "name": "Website Essentials",
+      "content": "Basic care Website Essentials KSh 1,500 / month Monthly website health check Basic content support Light maintenance guidance Email follow-up support Enquire about Essentials →",
+      "prices": [
+        "KSh 1,500 / month"
+      ]
+    },
+    {
+      "id": "e241",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "package",
+      "name": "School Plus Care",
+      "content": "School plus School Plus Care KSh 3,000 / month Everything in Website Essentials Up to 3 small content updates monthly Monthly website check-in Support for school announcements Enquire about School Plus →",
+      "prices": [
+        "KSh 3,000 / month"
+      ]
+    },
+    {
+      "id": "e242",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School websites that look more established from day one.",
+      "content": "From nurseries to larger institutions, Orelqumi builds responsive education websites that help parents discover your school, understand your programmes and make enquiries with confidence.",
+      "prices": []
+    },
+    {
+      "id": "e243",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Choose the right school website package.",
+      "content": "Clear starting prices and defined features. Advanced systems are quoted separately.",
+      "prices": []
+    },
+    {
+      "id": "e244",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Starter School",
+      "content": "For nursery schools and smaller institutions.",
+      "prices": []
+    },
+    {
+      "id": "e245",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Starter School",
+      "content": "Up to 5 informational pages",
+      "prices": []
+    },
+    {
+      "id": "e246",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Starter School",
+      "content": "Responsive mobile-friendly design",
+      "prices": []
+    },
+    {
+      "id": "e247",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Starter School",
+      "content": "School profile and programmes",
+      "prices": []
+    },
+    {
+      "id": "e248",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Starter School",
+      "content": "Photo gallery",
+      "prices": []
+    },
+    {
+      "id": "e249",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Starter School",
+      "content": "Contact and admissions enquiry links",
+      "prices": []
+    },
+    {
+      "id": "e250",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Starter School",
+      "content": "Basic on-page SEO setup",
+      "prices": []
+    },
+    {
+      "id": "e251",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Standard School",
+      "content": "For growing primary and secondary schools.",
+      "prices": []
+    },
+    {
+      "id": "e252",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Standard School",
+      "content": "Up to 10 informational pages",
+      "prices": []
+    },
+    {
+      "id": "e253",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Standard School",
+      "content": "Everything in Starter",
+      "prices": []
+    },
+    {
+      "id": "e254",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Standard School",
+      "content": "News and announcements section",
+      "prices": []
+    },
+    {
+      "id": "e255",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Standard School",
+      "content": "Events calendar",
+      "prices": []
+    },
+    {
+      "id": "e256",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Standard School",
+      "content": "Staff profiles",
+      "prices": []
+    },
+    {
+      "id": "e257",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Standard School",
+      "content": "Downloadable school documents",
+      "prices": []
+    },
+    {
+      "id": "e258",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Standard School",
+      "content": "Configured admissions enquiry form",
+      "prices": []
+    },
+    {
+      "id": "e259",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Premium School",
+      "content": "For established schools and colleges.",
+      "prices": []
+    },
+    {
+      "id": "e260",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Premium School",
+      "content": "Custom-designed institutional website",
+      "prices": []
+    },
+    {
+      "id": "e261",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Premium School",
+      "content": "Content management options",
+      "prices": []
+    },
+    {
+      "id": "e262",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Premium School",
+      "content": "Advanced admissions features",
+      "prices": []
+    },
+    {
+      "id": "e263",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Premium School",
+      "content": "School news and media management",
+      "prices": []
+    },
+    {
+      "id": "e264",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Premium School",
+      "content": "Integrations quoted to requirements",
+      "prices": []
+    },
+    {
+      "id": "e265",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Premium School",
+      "content": "Extended testing and launch support",
+      "prices": []
+    },
+    {
+      "id": "e266",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Premium School",
+      "content": "Packages are proposed introductory offers. Student portals, school fee payments, SMS integrations and custom management systems are not included unless separately quoted. Client supplies content and school photos unless agreed otherwise.",
+      "prices": []
+    },
+    {
+      "id": "e267",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Keep the website current after launch.",
+      "content": "Maintenance is optional and billed separately from development.",
+      "prices": []
+    },
+    {
+      "id": "e268",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Website Essentials",
+      "content": "Monthly website health check",
+      "prices": []
+    },
+    {
+      "id": "e269",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Website Essentials",
+      "content": "Basic content support",
+      "prices": []
+    },
+    {
+      "id": "e270",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Website Essentials",
+      "content": "Light maintenance guidance",
+      "prices": []
+    },
+    {
+      "id": "e271",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Website Essentials",
+      "content": "Email follow-up support",
+      "prices": []
+    },
+    {
+      "id": "e272",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School Plus Care",
+      "content": "Everything in Website Essentials",
+      "prices": []
+    },
+    {
+      "id": "e273",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School Plus Care",
+      "content": "Up to 3 small content updates monthly",
+      "prices": []
+    },
+    {
+      "id": "e274",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School Plus Care",
+      "content": "Monthly website check-in",
+      "prices": []
+    },
+    {
+      "id": "e275",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School Plus Care",
+      "content": "Support for school announcements",
+      "prices": []
+    },
+    {
+      "id": "e276",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School Plus Care",
+      "content": "Maintenance begins only after agreement and confirmation. No automatic payments are collected on this website. Hosting, domain renewals, premium tools, new features and major redesigns are excluded unless quoted.",
+      "prices": []
+    },
+    {
+      "id": "e277",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Discuss",
+      "content": "Tell Orelqumi about your school, required pages and what information parents need most.",
+      "prices": []
+    },
+    {
+      "id": "e278",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Agree",
+      "content": "Receive a scope, quotation and timeline based on the most suitable package.",
+      "prices": []
+    },
+    {
+      "id": "e279",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Build",
+      "content": "The website is created, reviewed and refined with your feedback.",
+      "prices": []
+    },
+    {
+      "id": "e280",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Launch",
+      "content": "After approval and final payment, the website is handed over with optional support plans.",
+      "prices": []
+    },
+    {
+      "id": "e286",
+      "url": "https://orelqum.pages.dev/school-packages.html",
+      "title": "School Website Design Packages in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Ready to discuss your school website?",
+      "content": "Choose a package now or request a consultation if you need help deciding.",
+      "prices": []
+    },
+    {
+      "id": "e287",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Business websites",
+      "content": "01 Business websites Websites for companies, consultants and professional service providers. Business presentation Lead capture pages Modern sections Request a business website →"
+    },
+    {
+      "id": "e288",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "School websites",
+      "content": "02 School websites Websites for schools, colleges and institutions with structured information flow. Admissions content Updates & notices Parent confidence See school packages →"
+    },
+    {
+      "id": "e289",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "E-commerce builds",
+      "content": "03 E-commerce builds Showcase products or services with cleaner shopping or enquiry journeys. Product sections Payment-ready design Action-driven pages Discuss e-commerce →"
+    },
+    {
+      "id": "e290",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Landing pages",
+      "content": "04 Landing pages Focused pages for promotions, campaigns, launches and lead generation. Offer-driven structure Fast loading Clear conversion path Launch a landing page →"
+    },
+    {
+      "id": "e291",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Website redesigns",
+      "content": "05 Website redesigns Refresh older websites so they feel stronger, more modern and more trustworthy. Visual refinement Cleaner navigation Better first impression Plan a redesign →"
+    },
+    {
+      "id": "e292",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Maintenance & support",
+      "content": "06 Maintenance & support Optional care plans after launch so the website stays current and well-presented. Content updates Routine checks Support windows View support options →"
+    },
+    {
+      "id": "e293",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Video-ready content blocks",
+      "content": "07 Video-ready content blocks Landing areas prepared for short-form videos, demos, class clips and announcements. Hero media spaces Showcase blocks Launch content Ask about media sections →"
+    },
+    {
+      "id": "e294",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Academy training",
+      "content": "08 Academy training Practical web development learning for beginners, future freelancers and creators. Structured pathways Practical guidance Growth-focused learning Explore the academy →"
+    },
+    {
+      "id": "e295",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Brief",
+      "content": "01 Brief Tell Orelqumi what you need and the kind of audience you want to reach."
+    },
+    {
+      "id": "e296",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Recommend",
+      "content": "02 Recommend Receive guidance on the best package, structure or service path."
+    },
+    {
+      "id": "e297",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Create",
+      "content": "03 Create The site or section is built with premium styling, structure and motion."
+    },
+    {
+      "id": "e298",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "service",
+      "name": "Launch",
+      "content": "04 Launch Approve, publish and continue with optional maintenance if needed."
+    },
+    {
+      "id": "e299",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Services designed to look premium and convert attention into trust.",
+      "content": "From business websites to school packages and after-launch care, these are the core digital services available through Orelqumi Technologies.",
+      "prices": []
+    },
+    {
+      "id": "e300",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Eight clear service areas.",
+      "content": "Each service is structured to help a visitor understand the offer quickly and move confidently to the next step.",
+      "prices": []
+    },
+    {
+      "id": "e301",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Business websites",
+      "content": "Websites for companies, consultants and professional service providers.",
+      "prices": []
+    },
+    {
+      "id": "e302",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Business websites",
+      "content": "Business presentation",
+      "prices": []
+    },
+    {
+      "id": "e303",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Business websites",
+      "content": "Lead capture pages",
+      "prices": []
+    },
+    {
+      "id": "e304",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Business websites",
+      "content": "Modern sections",
+      "prices": []
+    },
+    {
+      "id": "e305",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School websites",
+      "content": "Websites for schools, colleges and institutions with structured information flow.",
+      "prices": []
+    },
+    {
+      "id": "e306",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School websites",
+      "content": "Admissions content",
+      "prices": []
+    },
+    {
+      "id": "e307",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School websites",
+      "content": "Updates & notices",
+      "prices": []
+    },
+    {
+      "id": "e308",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "School websites",
+      "content": "Parent confidence",
+      "prices": []
+    },
+    {
+      "id": "e309",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "E-commerce builds",
+      "content": "Showcase products or services with cleaner shopping or enquiry journeys.",
+      "prices": []
+    },
+    {
+      "id": "e310",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "E-commerce builds",
+      "content": "Product sections",
+      "prices": []
+    },
+    {
+      "id": "e311",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "E-commerce builds",
+      "content": "Payment-ready design",
+      "prices": []
+    },
+    {
+      "id": "e312",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "E-commerce builds",
+      "content": "Action-driven pages",
+      "prices": []
+    },
+    {
+      "id": "e313",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Landing pages",
+      "content": "Focused pages for promotions, campaigns, launches and lead generation.",
+      "prices": []
+    },
+    {
+      "id": "e314",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Landing pages",
+      "content": "Offer-driven structure",
+      "prices": []
+    },
+    {
+      "id": "e315",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Landing pages",
+      "content": "Fast loading",
+      "prices": []
+    },
+    {
+      "id": "e316",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Landing pages",
+      "content": "Clear conversion path",
+      "prices": []
+    },
+    {
+      "id": "e317",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Website redesigns",
+      "content": "Refresh older websites so they feel stronger, more modern and more trustworthy.",
+      "prices": []
+    },
+    {
+      "id": "e318",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Website redesigns",
+      "content": "Visual refinement",
+      "prices": []
+    },
+    {
+      "id": "e319",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Website redesigns",
+      "content": "Cleaner navigation",
+      "prices": []
+    },
+    {
+      "id": "e320",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Website redesigns",
+      "content": "Better first impression",
+      "prices": []
+    },
+    {
+      "id": "e321",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Maintenance & support",
+      "content": "Optional care plans after launch so the website stays current and well-presented.",
+      "prices": []
+    },
+    {
+      "id": "e322",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Maintenance & support",
+      "content": "Content updates",
+      "prices": []
+    },
+    {
+      "id": "e323",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Maintenance & support",
+      "content": "Routine checks",
+      "prices": []
+    },
+    {
+      "id": "e324",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Maintenance & support",
+      "content": "Support windows",
+      "prices": []
+    },
+    {
+      "id": "e325",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Video-ready content blocks",
+      "content": "Landing areas prepared for short-form videos, demos, class clips and announcements.",
+      "prices": []
+    },
+    {
+      "id": "e326",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Video-ready content blocks",
+      "content": "Hero media spaces",
+      "prices": []
+    },
+    {
+      "id": "e327",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Video-ready content blocks",
+      "content": "Showcase blocks",
+      "prices": []
+    },
+    {
+      "id": "e328",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Video-ready content blocks",
+      "content": "Launch content",
+      "prices": []
+    },
+    {
+      "id": "e329",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Academy training",
+      "content": "Practical web development learning for beginners, future freelancers and creators.",
+      "prices": []
+    },
+    {
+      "id": "e330",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Academy training",
+      "content": "Structured pathways",
+      "prices": []
+    },
+    {
+      "id": "e331",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Academy training",
+      "content": "Practical guidance",
+      "prices": []
+    },
+    {
+      "id": "e332",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Academy training",
+      "content": "Growth-focused learning",
+      "prices": []
+    },
+    {
+      "id": "e333",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Brief",
+      "content": "Tell Orelqumi what you need and the kind of audience you want to reach.",
+      "prices": []
+    },
+    {
+      "id": "e334",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Recommend",
+      "content": "Receive guidance on the best package, structure or service path.",
+      "prices": []
+    },
+    {
+      "id": "e335",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Create",
+      "content": "The site or section is built with premium styling, structure and motion.",
+      "prices": []
+    },
+    {
+      "id": "e336",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Launch",
+      "content": "Approve, publish and continue with optional maintenance if needed.",
+      "prices": []
+    },
+    {
+      "id": "e337",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "A more VIP digital experience for your visitors.",
+      "content": "The goal is not only to have a website, but to make the site feel better from the first glance: more confident, more elegant and more organised.",
+      "prices": []
+    },
+    {
+      "id": "e338",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "A more VIP digital experience for your visitors.",
+      "content": "Reduced empty white spaces",
+      "prices": []
+    },
+    {
+      "id": "e339",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "A more VIP digital experience for your visitors.",
+      "content": "Dark premium visual identity",
+      "prices": []
+    },
+    {
+      "id": "e340",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "A more VIP digital experience for your visitors.",
+      "content": "Animations with different motion styles",
+      "prices": []
+    },
+    {
+      "id": "e341",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "A more VIP digital experience for your visitors.",
+      "content": "Clearer pricing and service presentation",
+      "prices": []
+    },
+    {
+      "id": "e342",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "A more VIP digital experience for your visitors.",
+      "content": "Video and meeting-ready layout blocks",
+      "prices": []
+    },
+    {
+      "id": "e343",
+      "url": "https://orelqum.pages.dev/services.html",
+      "title": "Website Development Services in Kenya | Orelqumi",
+      "kind": "passage",
+      "name": "Not sure which service fits your project?",
+      "content": "Send Orelqumi a short description of your business or school and get a clear starting recommendation.",
+      "prices": []
+    },
+    {
+      "id": "e344",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Landing Page & Promotional",
+      "content": "01 Web development Landing Page & Promotional Focused single-page promotional website. Indicative starting price KSh 6,500 Get quote →",
+      "prices": [
+        "KSh 6,500"
+      ]
+    },
+    {
+      "id": "e345",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Personal Portfolio",
+      "content": "02 Web development Personal Portfolio Personal profile, projects and contact. Indicative starting price KSh 8,000 Get quote →",
+      "prices": [
+        "KSh 8,000"
+      ]
+    },
+    {
+      "id": "e346",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Blog & Magazine & News",
+      "content": "03 Web development Blog & Magazine & News Editorial pages and publication layout. Indicative starting price KSh 12,000 Get quote →",
+      "prices": [
+        "KSh 12,000"
+      ]
+    },
+    {
+      "id": "e347",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Business & Company",
+      "content": "04 Web development Business & Company A professional website for a small business. Indicative starting price KSh 13,000 Get quote →",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e348",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Construction & Home Services",
+      "content": "05 Web development Construction & Home Services Services, project gallery and enquiries. Indicative starting price KSh 13,000 Get quote →",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e349",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "School & Education",
+      "content": "06 Education School & Education Starter informational school website. Indicative starting price KSh 13,000 Get quote →",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e350",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Church & Religious Organisation",
+      "content": "07 Web development Church & Religious Organisation Programmes, events and contact details. Indicative starting price KSh 13,000 Get quote →",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e351",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Professional Services",
+      "content": "08 Web development Professional Services Professional profile and lead generation. Indicative starting price KSh 15,000 Get quote →",
+      "prices": [
+        "KSh 15,000"
+      ]
+    },
+    {
+      "id": "e352",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Restaurant & Food Business",
+      "content": "09 Web development Restaurant & Food Business Menu, gallery and enquiry or order links. Indicative starting price KSh 15,000 Get quote →",
+      "prices": [
+        "KSh 15,000"
+      ]
+    },
+    {
+      "id": "e353",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "NGO & Charity & Organisation",
+      "content": "10 Web development NGO & Charity & Organisation Programmes, impact and ways to connect. Indicative starting price KSh 16,000 Get quote →",
+      "prices": [
+        "KSh 16,000"
+      ]
+    },
+    {
+      "id": "e354",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Healthcare & Clinic",
+      "content": "11 Web development Healthcare & Clinic Service information and appointment enquiries. Indicative starting price KSh 18,000 Get quote →",
+      "prices": [
+        "KSh 18,000"
+      ]
+    },
+    {
+      "id": "e355",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Hotel & Tourism & Travel",
+      "content": "12 Web development Hotel & Tourism & Travel Property or travel showcases and enquiries. Indicative starting price KSh 22,000 Get quote →",
+      "prices": [
+        "KSh 22,000"
+      ]
+    },
+    {
+      "id": "e356",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Real Estate & Property",
+      "content": "13 Web development Real Estate & Property Property showcase with enquiry links. Indicative starting price KSh 22,000 Get quote →",
+      "prices": [
+        "KSh 22,000"
+      ]
+    },
+    {
+      "id": "e357",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Events & Booking",
+      "content": "14 Web development Events & Booking Event pages with booking enquiry workflows. Indicative starting price KSh 25,000 Get quote →",
+      "prices": [
+        "KSh 25,000"
+      ]
+    },
+    {
+      "id": "e358",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Online Store & E-commerce",
+      "content": "15 Web development Online Store & E-commerce Starter shop; payments and integrations scoped. Indicative starting price KSh 30,000 Get quote →",
+      "prices": [
+        "KSh 30,000"
+      ]
+    },
+    {
+      "id": "e359",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Custom Web App & Online Platform",
+      "content": "16 Web development Custom Web App & Online Platform Discovery-based custom platform pricing. Indicative starting price KSh 50,000+ Get quote →",
+      "prices": [
+        "KSh 50,000+"
+      ]
+    },
+    {
+      "id": "e360",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "package",
+      "name": "Website Maintenance & Support",
+      "content": "17 Support Website Maintenance & Support Optional recurring care; custom terms apply. Monthly from KSh 1,500/mo Get quote →",
+      "prices": [
+        "KSh 1,500"
+      ]
+    },
+    {
+      "id": "e361",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Find the website you need. See where pricing starts.",
+      "content": "Whether you need a personal portfolio, a business website, an online store or a school website, explore indicative starting rates before requesting a tailored quotation.",
+      "prices": []
+    },
+    {
+      "id": "e362",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Different website types. Different starting prices.",
+      "content": "Prices are introductory guides in Kenyan shillings, not automatic final quotations. Features, page count and complexity determine the agreed project price.",
+      "prices": []
+    },
+    {
+      "id": "e363",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Landing Page & Promotional",
+      "content": "Focused single-page promotional website.",
+      "prices": []
+    },
+    {
+      "id": "e364",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Personal Portfolio",
+      "content": "Personal profile, projects and contact.",
+      "prices": []
+    },
+    {
+      "id": "e365",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Blog & Magazine & News",
+      "content": "Editorial pages and publication layout.",
+      "prices": []
+    },
+    {
+      "id": "e366",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Business & Company",
+      "content": "A professional website for a small business.",
+      "prices": []
+    },
+    {
+      "id": "e367",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Construction & Home Services",
+      "content": "Services, project gallery and enquiries.",
+      "prices": []
+    },
+    {
+      "id": "e368",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "School & Education",
+      "content": "Starter informational school website.",
+      "prices": []
+    },
+    {
+      "id": "e369",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Church & Religious Organisation",
+      "content": "Programmes, events and contact details.",
+      "prices": []
+    },
+    {
+      "id": "e370",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Professional Services",
+      "content": "Professional profile and lead generation.",
+      "prices": []
+    },
+    {
+      "id": "e371",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Restaurant & Food Business",
+      "content": "Menu, gallery and enquiry or order links.",
+      "prices": []
+    },
+    {
+      "id": "e372",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "NGO & Charity & Organisation",
+      "content": "Programmes, impact and ways to connect.",
+      "prices": []
+    },
+    {
+      "id": "e373",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Healthcare & Clinic",
+      "content": "Service information and appointment enquiries.",
+      "prices": []
+    },
+    {
+      "id": "e374",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Hotel & Tourism & Travel",
+      "content": "Property or travel showcases and enquiries.",
+      "prices": []
+    },
+    {
+      "id": "e375",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Real Estate & Property",
+      "content": "Property showcase with enquiry links.",
+      "prices": []
+    },
+    {
+      "id": "e376",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Events & Booking",
+      "content": "Event pages with booking enquiry workflows.",
+      "prices": []
+    },
+    {
+      "id": "e377",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Online Store & E-commerce",
+      "content": "Starter shop; payments and integrations scoped.",
+      "prices": []
+    },
+    {
+      "id": "e378",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Custom Web App & Online Platform",
+      "content": "Discovery-based custom platform pricing.",
+      "prices": []
+    },
+    {
+      "id": "e379",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Website Maintenance & Support",
+      "content": "Optional recurring care; custom terms apply.",
+      "prices": []
+    },
+    {
+      "id": "e380",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Other & Not Sure Yet",
+      "content": "Discuss your requirements first.",
+      "prices": []
+    },
+    {
+      "id": "e381",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "Other & Not Sure Yet",
+      "content": "These are proposed introductory starting prices. They typically cover a basic informational version of each website type. Domain, hosting, paid plugins, licensed content, complex booking/payment integrations and custom functionality are quoted separately. No automatic subscription billing is connected.",
+      "prices": []
+    },
+    {
+      "id": "e382",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "A guide first. A clear quotation before work starts.",
+      "content": "Choose a website type, describe the number of pages and features you need, then receive a scoped quotation. A starter price is not a guarantee that advanced features are included.",
+      "prices": []
+    },
+    {
+      "id": "e383",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "A guide first. A clear quotation before work starts.",
+      "content": "Browse starting prices",
+      "prices": []
+    },
+    {
+      "id": "e384",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "A guide first. A clear quotation before work starts.",
+      "content": "Choose a website category",
+      "prices": []
+    },
+    {
+      "id": "e385",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "A guide first. A clear quotation before work starts.",
+      "content": "Explain your needs in the quote form",
+      "prices": []
+    },
+    {
+      "id": "e386",
+      "url": "https://orelqum.pages.dev/website-pricing.html",
+      "title": "Website Design Prices in Kenya | Orelqumi Technologies",
+      "kind": "passage",
+      "name": "A guide first. A clear quotation before work starts.",
+      "content": "Confirm scope and payment terms before development",
+      "prices": []
+    },
+    {
+      "id": "e387",
+      "url": "https://orelqum.pages.dev/contact.html",
+      "title": "Contact a Web Developer | Orelqumi Technologies",
+      "kind": "contact",
+      "name": "Official business contacts",
+      "content": "email: barakareshmy@gmail.com · phone: 0727271122 · whatsapp: +254727271122 · office: Kenya (KE) · location: Kenya (KE)"
+    },
+    {
+      "id": "e388",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Landing Page / Promotional Website",
+      "content": "Landing Page / Promotional Website: KSh 6,500 (calculator starting amount)",
+      "prices": [
+        "KSh 6,500"
+      ]
+    },
+    {
+      "id": "e389",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Personal Portfolio Website",
+      "content": "Personal Portfolio Website: KSh 8,000 (calculator starting amount)",
+      "prices": [
+        "KSh 8,000"
+      ]
+    },
+    {
+      "id": "e390",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Blog / Magazine / News Website",
+      "content": "Blog / Magazine / News Website: KSh 12,000 (calculator starting amount)",
+      "prices": [
+        "KSh 12,000"
+      ]
+    },
+    {
+      "id": "e391",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Business / Company Website",
+      "content": "Business / Company Website: KSh 13,000 (calculator starting amount)",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e392",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Construction / Home Services Website",
+      "content": "Construction / Home Services Website: KSh 13,000 (calculator starting amount)",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e393",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "School / Education Website",
+      "content": "School / Education Website: KSh 13,000 (calculator starting amount)",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e394",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Church / Religious Organisation Website",
+      "content": "Church / Religious Organisation Website: KSh 13,000 (calculator starting amount)",
+      "prices": [
+        "KSh 13,000"
+      ]
+    },
+    {
+      "id": "e395",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Professional Services Website",
+      "content": "Professional Services Website: KSh 15,000 (calculator starting amount)",
+      "prices": [
+        "KSh 15,000"
+      ]
+    },
+    {
+      "id": "e396",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Restaurant / Food Business Website",
+      "content": "Restaurant / Food Business Website: KSh 15,000 (calculator starting amount)",
+      "prices": [
+        "KSh 15,000"
+      ]
+    },
+    {
+      "id": "e397",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "NGO / Charity / Organisation Website",
+      "content": "NGO / Charity / Organisation Website: KSh 16,000 (calculator starting amount)",
+      "prices": [
+        "KSh 16,000"
+      ]
+    },
+    {
+      "id": "e398",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Healthcare / Clinic Website",
+      "content": "Healthcare / Clinic Website: KSh 18,000 (calculator starting amount)",
+      "prices": [
+        "KSh 18,000"
+      ]
+    },
+    {
+      "id": "e399",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Hotel / Tourism / Travel Website",
+      "content": "Hotel / Tourism / Travel Website: KSh 22,000 (calculator starting amount)",
+      "prices": [
+        "KSh 22,000"
+      ]
+    },
+    {
+      "id": "e400",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Real Estate / Property Website",
+      "content": "Real Estate / Property Website: KSh 22,000 (calculator starting amount)",
+      "prices": [
+        "KSh 22,000"
+      ]
+    },
+    {
+      "id": "e401",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Events / Booking Website",
+      "content": "Events / Booking Website: KSh 25,000 (calculator starting amount)",
+      "prices": [
+        "KSh 25,000"
+      ]
+    },
+    {
+      "id": "e402",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Online Store / E-commerce Website",
+      "content": "Online Store / E-commerce Website: KSh 30,000 (calculator starting amount)",
+      "prices": [
+        "KSh 30,000"
+      ]
+    },
+    {
+      "id": "e403",
+      "url": "https://orelqum.pages.dev/build-your-website.html",
+      "title": "Website Cost Calculator | Build Your Website | Orelqumi",
+      "kind": "calculator",
+      "name": "Custom Web App / Online Platform",
+      "content": "Custom Web App / Online Platform: KSh 50,000 (calculator starting amount)",
+      "prices": [
+        "KSh 50,000"
+      ]
+    }
+  ],
+  "restricted": [
+    "dashboard-design5.html",
+    "dashboard-setup.html",
+    "dashboard.html",
+    "pay-invoice.html",
+    "payment-status.html"
+  ]
+}
