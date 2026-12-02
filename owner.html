@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meet the Founder | Orelqumi Technologies</title>
+<meta name="description" content="Meet the founder of Orelqumi Technologies: background, what he does, and the projects he has delivered.">
+<style>
+  :root{
+    --navy:#0b1a2b; --navy2:#102a43; --card:#12263d; --line:rgba(255,255,255,.09);
+    --text:#eaf0f7; --muted:#a9b8c9; --orange:#ee7b4d; --orange2:#f59a72; --green:#14683f; --cream:#fdeee4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--navy);color:var(--text);line-height:1.65}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1100px,92%);margin:0 auto}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(11,26,43,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+  .logo{font-weight:800;font-size:1.15rem;letter-spacing:.3px}
+  .logo span{color:var(--orange)}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap;font-size:.92rem;font-weight:600}
+  nav a{opacity:.85}
+  nav a:hover,nav a.on{opacity:1;color:var(--orange2)}
+  .btn{display:inline-block;padding:11px 20px;border-radius:12px;font-weight:700;font-size:.95rem;transition:transform .25s ease,box-shadow .25s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-o{background:var(--orange);color:#fff;box-shadow:0 8px 22px rgba(238,123,77,.28)}
+  .btn-g{background:var(--green);color:#fff}
+  .btn-l{border:1px solid var(--line);background:rgba(255,255,255,.04)}
+
+  /* hero */
+  .hero{padding:64px 0 48px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  .eyebrow{color:var(--orange2);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+  h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.1;margin:12px 0 16px}
+  h1 em{color:var(--orange);font-style:normal}
+  .lead{color:var(--muted);font-size:1.08rem;max-width:56ch}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .photo{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.45);max-width:380px;justify-self:center}
+  .photo img{width:100%;height:auto;aspect-ratio:3/4.4;object-fit:cover;object-position:top}
+  .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 65%,rgba(11,26,43,.55))}
+  .badge{position:absolute;left:14px;bottom:14px;z-index:2;background:rgba(11,26,43,.78);border:1px solid var(--line);padding:8px 14px;border-radius:12px;font-size:.85rem;font-weight:600}
+
+  /* sections */
+  section{padding:56px 0}
+  h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:8px}
+  .sub{color:var(--muted);max-width:60ch;margin-bottom:28px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+  .card h3{font-size:1.08rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.96rem}
+  .tag{display:inline-block;margin-top:12px;font-size:.78rem;font-weight:700;color:var(--orange2);background:rgba(238,123,77,.12);padding:4px 10px;border-radius:99px}
+
+  .details dl{display:grid;grid-template-columns:150px 1fr;gap:12px 16px}
+  .details dt{color:var(--muted);font-weight:600;font-size:.92rem}
+  .details dd{font-weight:600}
+
+  /* placeholders the owner must fill in */
+  .ph{background:rgba(238,123,77,.16);border:1px dashed var(--orange);border-radius:6px;padding:0 6px;color:var(--orange2)}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px}
+  .stat{text-align:center;padding:20px;border-radius:16px;background:var(--navy2);border:1px solid var(--line)}
+  .stat b{display:block;font-size:1.8rem;color:var(--orange)}
+  .stat span{color:var(--muted);font-size:.85rem}
+
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .gallery figure{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .gallery img{width:100%;height:520px;object-fit:cover;object-position:top;transition:transform .8s ease}
+  .gallery figure:hover img{transform:scale(1.04)}
+
+  .final{text-align:center;background:linear-gradient(135deg,var(--navy2),#17385a);border:1px solid var(--line);border-radius:24px;padding:48px 24px}
+  .final h2 em{color:var(--orange);font-style:normal}
+  .final .cta{justify-content:center}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.88rem;text-align:center}
+
+  /* featured work: filter tabs and screenshot cards */
+  .tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 28px}
+  .tab{font:inherit;font-weight:700;font-size:.82rem;cursor:pointer;color:var(--text);background:rgba(255,255,255,.06);border:1px solid var(--line);padding:9px 16px;border-radius:99px;transition:background .3s,transform .3s}
+  .tab:hover{transform:translateY(-2px)}
+  .tab.on{background:var(--orange);border-color:var(--orange);color:#fff}
+  .works{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .work{background:#fff;color:#1b2430;border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.35);display:flex;flex-direction:column;transition:transform .5s ease,box-shadow .5s ease}
+  .work:hover{transform:translateY(-6px);box-shadow:0 22px 46px rgba(0,0,0,.45)}
+  .work img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:#e8edf3}
+  .wb{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .wb h3{font-size:1rem}
+  .wb small{color:#6b7787;font-weight:600}
+  .wb p{color:#4a5565;font-size:.9rem}
+  .pill{align-self:flex-start;font-size:.78rem;font-weight:600;color:var(--orange);background:#fdeee4;border:1px solid #f6cdb8;padding:4px 12px;border-radius:99px;margin-top:4px}
+  .visit{color:var(--orange);font-weight:800;font-size:.9rem;margin-top:auto;padding-top:8px}
+  .visit:hover{text-decoration:underline}
+  .work.hide{display:none}
+  .work.pop{animation:rv .7s cubic-bezier(.22,.61,.36,1) both}
+  @media (max-width:860px){.works{grid-template-columns:1fr}}
+
+  /* gentle slow reveal */
+  .rv{opacity:0;transform:translateY(18px);animation:rv .9s cubic-bezier(.22,.61,.36,1) forwards}
+  .rv:nth-child(2){animation-delay:.12s}.rv:nth-child(3){animation-delay:.24s}.rv:nth-child(4){animation-delay:.36s}
+  @keyframes rv{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.rv{animation:none;opacity:1;transform:none}.btn,.gallery img{transition:none}}
+
+  @media (max-width:860px){
+    .hero{grid-template-columns:1fr;padding-top:36px}
+    .grid2,.grid3,.gallery{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .details dl{grid-template-columns:1fr}
+    .gallery img{height:440px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Orelqumi<span>.</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="website-pricing.html">Pricing</a></li>
+        <li><a href="academy.html">Academy</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="on" href="owner.html">Founder</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-o" href="quote.html">Get a Quote</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <p class="eyebrow rv">Meet the founder</p>
+      <h1 class="rv">Hi, I'm Gyane Baraka Reshmy.<br>I build websites that <em>work for you.</em></h1>
+      <p class="lead rv">I'm a web developer based in Nairobi, Kenya, with hands-on experience developing and maintaining websites and a strong grounding in computer and digital skills. I run Orelqumi Technologies, where we combine website development with practical digital-skills education: "Technology with a purpose."</p>
+      <div class="cta rv">
+        <a class="btn btn-o" href="quote.html">Start your project</a>
+        <a class="btn btn-g" href="https://wa.me/254727271122">Chat on WhatsApp</a>
+        <a class="btn btn-l" href="#projects">See my work</a>
+      </div>
+    </div>
+    <div class="photo rv">
+      <img src="owner-1.webp" alt="Gyane Baraka Reshmy, founder of Orelqumi Technologies, standing in the office reception">
+      <span class="badge">Founder, Orelqumi Technologies</span>
+    </div>
+  </div>
+
+  <!-- ABOUT + DETAILS -->
+  <section id="about">
+    <h2>About me</h2>
+    <p class="sub">The person behind Orelqumi Digital and Orelqumi Academy.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>My story</h3>
+        <p>I got into technology by learning to use computers and then building and maintaining a website of my own, which gave me real, practical experience creating a digital platform and keeping it running. I completed the Ajira curriculum modules certificate in 2021 and have kept building my digital skills since.</p>
+        <p style="margin-top:12px">I'm also interested in customer engagement, sales and marketing, because the best websites start by understanding the people who will use them.</p>
+        <p style="margin-top:12px">I believe in three values: <b>Craft</b> (thoughtful design and attention to detail), <b>Clarity</b> (open communication and clearly scoped work) and <b>Opportunity</b> (hands-on learning that builds independence).</p>
+      </div>
+      <div class="card details">
+        <h3 style="margin-bottom:14px">Details</h3>
+        <dl>
+          <dt>Full name</dt><dd>Gyane Baraka Reshmy</dd>
+          <dt>Role</dt><dd>Founder, Orelqumi Technologies</dd>
+          <dt>Based in</dt><dd>Nairobi, Kenya</dd>
+          <dt>Experience</dt><dd>Website development and maintenance</dd>
+          <dt>Certificate</dt><dd>Ajira Curriculum Modules (2021)</dd>
+          <dt>Email</dt><dd><a href="mailto:barakareshmy@gmail.com" style="color:var(--orange2)">barakareshmy@gmail.com</a></dd>
+          <dt>Phone / WhatsApp</dt><dd><a href="https://wa.me/254727271122" style="color:var(--orange2)">+254 727 271 122</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT HE DOES -->
+  <section id="what">
+    <h2>What I do</h2>
+    <p class="sub">Websites and digital skills for businesses, schools, organisations and learners.</p>
+    <div class="grid3">
+      <div class="card"><h3>Website design and development</h3><p>Business sites, portfolios, landing pages, school sites and redesigns, built mobile-friendly with a premium look.</p><span class="tag">From KSh 6,500</span></div>
+      <div class="card"><h3>Online stores</h3><p>E-commerce builds with clean shopping or enquiry flows and payment-ready design.</p><span class="tag">From KSh 30,000</span></div>
+      <div class="card"><h3>Maintenance and support</h3><p>Optional post-launch care: content updates, routine checks and support.</p><span class="tag">From KSh 1,500 / month</span></div>
+      <div class="card"><h3>School websites</h3><p>Starter, Standard and Premium school packages with admissions content, news and events.</p><span class="tag">From KSh 13,000</span></div>
+      <div class="card"><h3>Orelqumi Academy</h3><p>Web development fundamentals, front-end development and website building for businesses.</p><span class="tag">Enquire to enrol</span></div>
+      <div class="card"><h3>Branding and digital marketing</h3><p>Visual identity, video-ready content blocks and campaign pages that support your website.</p><span class="tag">Quoted per project</span></div>
+    </div>
+  </section>
+
+  <!-- SKILLS AND TRAINING -->
+  <section id="skills">
+    <h2>Skills and training</h2>
+    <p class="sub">The practical foundation behind the work.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Key skills</h3>
+        <p>Computer literacy and use of digital tools<br>Website development and website maintenance<br>Familiarity with online platforms and digital systems<br>Working with website content and digital systems</p>
+      </div>
+      <div class="card">
+        <h3>Training and growth</h3>
+        <p><b>Ajira Curriculum Modules</b>, certificate, completed 2021, backed by hands-on computer use and website work.</p>
+        <p style="margin-top:10px">Currently growing skills in customer engagement, product promotion, lead follow-up and supporting sales teams.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 style="text-align:center">Featured Work</h2>
+    <p class="sub" style="text-align:center;margin-left:auto;margin-right:auto">Explore a selection of websites developed for businesses, service providers and digital platforms.</p>
+
+    <div class="tabs" role="tablist" aria-label="Filter projects">
+      <button class="tab on" data-f="all" role="tab">All</button>
+      <button class="tab" data-f="Website Development" role="tab">Website Development</button>
+      <button class="tab" data-f="Application Development" role="tab">Application Development</button>
+      <button class="tab" data-f="Branding" role="tab">Branding</button>
+      <button class="tab" data-f="Digital Marketing" role="tab">Digital Marketing</button>
+      <button class="tab" data-f="Video Production" role="tab">Video Production</button>
+    </div>
+
+    <div class="works">
+      <article class="work" data-cats="Website Development">
+        <img src="assets/featured-work/safi-nourish.webp" alt="Safi Nourish Co website screenshot" loading="lazy">
+        <div class="wb"><h3>Safi Nourish Co</h3><small>Website Development</small>
+          <p>A product-focused website presenting cooking tallow, with clear product information and shopping options.</p>
+          <span class="pill">Food &amp; e-commerce</span>
+          <a class="visit" href="https://safi-nourish-co.pages.dev/" target="_blank" rel="noopener">Visit website ↗</a></div>
+      </article>
+      <article class="work" data-cats="Website Development">
+        <img src="assets/featured-work/savens-family-home.webp" alt="Savens Adult Family Home website screenshot" loading="lazy">
+        <div class="wb"><h3>Savens Adult Family Home</h3><small>Website Development</small>
+          <p>A residential care website introducing services, the home environment and ways for families to get in touch.</p>
+          <span class="pill">Care services</span>
+          <a class="visit" href="https://savensadultfamilyhome.github.io/contact.html" target="_blank" rel="noopener">Visit website ↗</a></div>
+      </article>
+      <article class="work" data-cats="Website Development|Branding">
+        <img src="assets/featured-work/hit-kenya.webp" alt="HIT Kenya website screenshot" loading="lazy">
+        <div class="wb"><h3>HIT Kenya</h3><small>Website Development · Branding</small>
+          <p>An events and entertainment platform featuring creator experiences, marketplace services and ticketing information.</p>
+          <span class="pill">Events &amp; entertainment</span>
+          <a class="visit" href="https://hitkenyaevents-debug.github.io/hit_kenya/index.html" target="_blank" rel="noopener">Visit website ↗</a></div>
+      </article>
+      <article class="work" data-cats="Website Development">
+        <img src="assets/featured-work/nuga-best-nairobi.webp" alt="Nuga Best Thika Road Nairobi website screenshot" loading="lazy">
+        <div class="wb"><h3>Nuga Best (Thika Road, Nairobi)</h3><small>Website Development</small>
+          <p>A wellness website highlighting therapy sessions, equipment and booking information.</p>
+          <span class="pill">Wellness</span>
+          <a class="visit" href="https://nugabestnairobithikaroad-stack.github.io/nuga-best/" target="_blank" rel="noopener">Visit website ↗</a></div>
+      </article>
+      <article class="work" data-cats="Website Development">
+        <img src="assets/featured-work/tusonge-digital.webp" alt="Tusonge Digital website screenshot" loading="lazy">
+        <div class="wb"><h3>Tusonge Digital</h3><small>Website Development</small>
+          <p>A digital-services website introducing business technology, creative services and ways to start a project.</p>
+          <span class="pill">Digital services</span>
+          <a class="visit" href="https://tusongedigital.co.ke/" target="_blank" rel="noopener">Visit website ↗</a></div>
+      </article>
+    </div>
+    <p id="noWork" class="sub" style="display:none;text-align:center;margin:24px auto 0">No projects in this category yet. <a href="quote.html" style="color:var(--orange2);font-weight:700">Start yours</a>.</p>
+    <p style="margin-top:22px"><a class="visit" href="portfolio.html">See our portfolio page ↗</a></p>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p class="sub">A few moments from the journey.</p>
+    <div class="gallery">
+      <figure><img src="owner-1.webp" alt="Gyane Baraka Reshmy in a navy three-piece suit in front of the Orelqumi Technologies sign" loading="lazy"></figure>
+      <figure><img src="owner-2.webp" alt="Gyane Baraka Reshmy in the Orelqumi Technologies office lobby" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="final">
+      <h2>Let's build something <em>worth visiting.</em></h2>
+      <p class="sub" style="margin:0 auto 22px">Tell me about your project and I'll recommend the right package.</p>
+      <div class="cta">
+        <a class="btn btn-o" href="quote.html">Request a quote</a>
+        <a class="btn btn-l" href="contact.html">Contact us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Orelqumi Technologies. Website concepts are illustrative. All project prices are indicative. · <a href="privacy.html" style="text-decoration:underline">Privacy</a></div>
+</footer>
+
+<script>
+  // Featured Work filter tabs
+  (function () {
+    var tabs = document.querySelectorAll(".tab");
+    var cards = document.querySelectorAll(".work");
+    var empty = document.getElementById("noWork");
+    tabs.forEach(function (t) {
+      t.addEventListener("click", function () {
+        tabs.forEach(function (x) { x.classList.remove("on"); });
+        t.classList.add("on");
+        var f = t.getAttribute("data-f"), shown = 0;
+        cards.forEach(function (c) {
+          var ok = f === "all" || c.getAttribute("data-cats").split("|").indexOf(f) > -1;
+          c.classList.toggle("hide", !ok);
+          if (ok) { shown++; c.classList.remove("pop"); void c.offsetWidth; c.classList.add("pop"); }
+        });
+        empty.style.display = shown ? "none" : "block";
+      });
+    });
+  })();
+</script>
+</body>
+</html>
