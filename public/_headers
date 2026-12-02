@@ -13,3 +13,27 @@
   X-Robots-Tag: noindex, nofollow
 /pay-invoice.html
   X-Robots-Tag: noindex
+
+/dashboard
+  X-Robots-Tag: noindex, nofollow
+
+/dashboard-design5
+  X-Robots-Tag: noindex, nofollow
+
+/dashboard-design5.html
+  X-Robots-Tag: noindex, nofollow
+
+/dashboard-login
+  X-Robots-Tag: noindex, nofollow
+
+/dashboard-setup
+  X-Robots-Tag: noindex, nofollow
+
+/pay-invoice
+  X-Robots-Tag: noindex, nofollow
+
+/payment-status
+  X-Robots-Tag: noindex, nofollow
+
+/payment-status.html
+  X-Robots-Tag: noindex, nofollow

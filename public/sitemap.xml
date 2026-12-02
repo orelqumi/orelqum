@@ -1,2 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://orelqum.pages.dev/</loc></url><url><loc>https://orelqum.pages.dev/services.html</loc></url><url><loc>https://orelqum.pages.dev/website-pricing.html</loc></url><url><loc>https://orelqum.pages.dev/build-your-website.html</loc></url><url><loc>https://orelqum.pages.dev/about.html</loc></url><url><loc>https://orelqum.pages.dev/digital.html</loc></url><url><loc>https://orelqum.pages.dev/academy.html</loc></url><url><loc>https://orelqum.pages.dev/courses.html</loc></url><url><loc>https://orelqum.pages.dev/contact.html</loc></url><url><loc>https://orelqum.pages.dev/school-packages.html</loc></url><url><loc>https://orelqum.pages.dev/portfolio.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://orelqum.pages.dev/</loc></url>
+  <url><loc>https://orelqum.pages.dev/services</loc></url>
+  <url><loc>https://orelqum.pages.dev/website-pricing</loc></url>
+  <url><loc>https://orelqum.pages.dev/build-your-website</loc></url>
+  <url><loc>https://orelqum.pages.dev/school-packages</loc></url>
+  <url><loc>https://orelqum.pages.dev/portfolio</loc></url>
+  <url><loc>https://orelqum.pages.dev/about</loc></url>
+  <url><loc>https://orelqum.pages.dev/digital</loc></url>
+  <url><loc>https://orelqum.pages.dev/academy</loc></url>
+  <url><loc>https://orelqum.pages.dev/courses</loc></url>
+  <url><loc>https://orelqum.pages.dev/contact</loc></url>
+</urlset>
