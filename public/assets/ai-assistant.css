@@ -92,3 +92,19 @@
 .oai-panel .oai-actions{gap:8px}.oai-panel .oai-actions .oai-primary,.oai-panel .oai-actions .oai-whatsapp{flex:1;white-space:normal;text-align:center}
 @media(max-width:600px){.oai-panel{width:100%;max-width:100%}.oai-panel .oai-top{padding-top:max(15px,env(safe-area-inset-top))}.oai-panel .oai-messages{padding:14px}.oai-panel .oai-welcome{padding:18px}.oai-panel .oai-chips{padding:7px 12px 9px;max-height:124px}.oai-panel .oai-compose{padding-left:12px;padding-right:12px}}
 @media(prefers-reduced-motion:reduce){.oai-panel .oai-thinking-dot{animation:none!important}}
+
+
+/* Orelqumi AI smooth replies — scoped entirely to the chat drawer. */
+.oai-panel .oai-turn:not(.oai-turn-user),.oai-panel .oai-result{animation:oai-msg-in .7s cubic-bezier(.22,.61,.36,1) both}
+@keyframes oai-msg-in{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.oai-panel .oai-reveal-text{white-space:pre-wrap;overflow-wrap:anywhere}
+.oai-panel .oai-word{opacity:0;display:inline-block;max-width:100%;overflow-wrap:anywhere;transform:translateY(4px);animation:oai-word-in .6s ease forwards}
+@keyframes oai-word-in{to{opacity:1;transform:translateY(0)}}
+.oai-panel .oai-thinking{gap:6px;padding:6px 4px}
+.oai-panel .oai-thinking-dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.35;animation:oai-dot-pulse 1.4s ease-in-out infinite}
+.oai-panel .oai-thinking-dot:nth-child(2){animation-delay:.2s}
+.oai-panel .oai-thinking-dot:nth-child(3){animation-delay:.4s}
+@keyframes oai-dot-pulse{0%,80%,100%{opacity:.25;transform:scale(.8)}40%{opacity:1;transform:scale(1.15)}}
+.oai-panel .oai-reveal-skip{align-self:flex-start;background:var(--oai-soft);color:var(--oai-text);border:1px solid var(--oai-border);border-radius:8px;padding:6px 10px;font:inherit;font-size:.72rem;font-weight:700;cursor:pointer;min-height:32px}
+.oai-panel .oai-reveal-skip:focus-visible{outline:2px solid #ee8247;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.oai-panel .oai-turn,.oai-panel .oai-result,.oai-panel .oai-word,.oai-panel .oai-thinking-dot{animation:none!important;opacity:1;transform:none}.oai-panel .oai-reveal-skip{display:none}}
